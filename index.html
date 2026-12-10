@@ -74,7 +74,9 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 @media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
 .people{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .person{text-align:center}
-.person img{border-radius:18px;border:3px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.2);aspect-ratio:1;object-fit:cover;width:100%}
+.person .ph{border-radius:18px;border:3px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.2);overflow:hidden;aspect-ratio:1}
+.person img{aspect-ratio:1;object-fit:cover;width:100%}
+.person .ph.soon img{filter:blur(7px);transform:scale(1.12)}
 .person h3{margin:10px 0 2px;font-family:Cinzel,serif;font-size:1.1rem;color:var(--teal)}
 .person p{margin:0;font-size:.85rem}
 @media(max-width:900px){.people{grid-template-columns:repeat(3,1fr)}}
@@ -163,12 +165,12 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>Meet the Characters</h2>
     <p class="sub">The kids (and one grandpa) at the heart of every story.</p>
     <div class="people">
-      <div class="person fade"><img src="alex.jpg?v=4" alt="Alex"><h3>Alex</h3><p>Curious, quiet, always asking questions.</p></div>
-      <div class="person fade"><img src="luna.jpg?v=4" alt="Luna"><h3>Luna</h3><p>Five years old. Sees what grown-ups miss.</p></div>
-      <div class="person fade"><img src="poto.jpg" alt="Grandpa Poto"><h3>Poto</h3><p>Alex's grandpa. Knows more than he says.</p></div>
-      <div class="person fade"><img src="nicole.jpg" alt="Nicole"><h3>Nicole</h3><p>Inventor. Loves a good mystery.</p></div>
-      <div class="person fade"><img src="dante.jpg" alt="Dante"><h3>Dante</h3><p>Competitive. Hard to impress.</p></div>
-      <div class="person fade"><img src="tomy.jpg" alt="Tomy"><h3>Tomy</h3><p>Funny, loyal, big heart.</p></div>
+      <div class="person fade"><div class="ph"><img src="alex.jpg?v=4" alt="Alex"></div><h3>Alex</h3><p>Curious, quiet, always asking questions.</p></div>
+      <div class="person fade"><div class="ph"><img src="luna.jpg?v=4" alt="Luna"></div><h3>Luna</h3><p>Five years old. Sees what grown-ups miss.</p></div>
+      <div class="person fade"><div class="ph soon"><img src="poto.jpg" alt="Grandpa Poto"></div><h3>Poto</h3><p>Alex's grandpa. Knows more than he says.</p></div>
+      <div class="person fade"><div class="ph soon"><img src="nicole.jpg" alt="Nicole"></div><h3>Nicole</h3><p>Inventor. Loves a good mystery.</p></div>
+      <div class="person fade"><div class="ph soon"><img src="dante.jpg" alt="Dante"></div><h3>Dante</h3><p>Competitive. Hard to impress.</p></div>
+      <div class="person fade"><div class="ph soon"><img src="tomy.jpg" alt="Tomy"></div><h3>Tomy</h3><p>Funny, loyal, big heart.</p></div>
     </div>
   </div>
 </section>
