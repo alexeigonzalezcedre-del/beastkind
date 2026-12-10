@@ -53,23 +53,25 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .idea{text-align:center}
 .idea p.big{font-family:Fraunces,serif;font-style:italic;font-size:clamp(1.3rem,3vw,1.8rem);max-width:760px;margin:0 auto 14px;color:var(--teal)}
 /* books */
-.books{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .book{text-align:center}
 .book img{border-radius:6px 12px 12px 6px;box-shadow:0 14px 28px rgba(0,0,0,.35);transition:transform .2s;margin:0 auto 14px}
 .book:hover img{transform:translateY(-6px) rotate(-1deg)}
 .tag{display:inline-block;background:var(--gold);color:#2a1b00;font-weight:800;font-size:.8rem;padding:4px 14px;border-radius:999px;letter-spacing:.05em}
 .book h3{margin:10px 0 4px;font-size:1.15rem}
 .book p{margin:0;font-size:.95rem}
-@media(max-width:760px){.books{grid-template-columns:1fr;max-width:300px;margin:0 auto}}
+@media(max-width:900px){.books{grid-template-columns:repeat(2,1fr);max-width:620px;margin:0 auto}}
+@media(max-width:520px){.books{grid-template-columns:1fr;max-width:300px}}
 .note{text-align:center;margin-top:34px;font-weight:700}
 /* cards */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .card{background:rgba(255,255,255,.06);border:2px solid rgba(242,182,50,.55);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3)}
 .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .card .body{padding:18px 20px 22px}
 .card h3{font-family:Cinzel,serif;color:var(--gold2);margin:0 0 6px;font-size:1.4rem}
 .card p{margin:0;font-size:.98rem;color:#e8efe9}
-@media(max-width:760px){.cards{grid-template-columns:1fr;max-width:380px;margin:0 auto}}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
+@media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
 .people{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .person{text-align:center}
 .person img{border-radius:18px;border:3px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.2);aspect-ratio:1;object-fit:cover;width:100%}
@@ -124,7 +126,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 <section class="parch idea">
   <div class="wrap fade">
     <p class="big">Lost socks. Sudden sneezes. Strange noises under the bed.</p>
-    <p class="sub" style="margin-bottom:0">Grown-ups always find an ordinary explanation. Kids discover something extraordinary. Beasts are not animals and not monsters — they are an ancient kind that has shared our world since long before us… and they trust children most.</p>
+    <p class="sub" style="margin-bottom:0">Grown-ups always find an ordinary explanation. Some kids discover something extraordinary. Beasts are not animals and not monsters — they are an ancient kind that has shared our world since long before us… and they trust children most.</p>
   </div>
 </section>
 
@@ -134,9 +136,10 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>The Beastkind Books</h2>
     <p class="sub">A magical collection of illustrated stories for kids ages 4–7 and their families. Every book is a complete adventure.</p>
     <div class="books">
-      <div class="book fade"><img src="spike-cover.jpg?v=4" alt="Book cover: Spike and the Missing Socks"><span class="tag">BOOK 1 · COMING SOON</span><h3>Spike and the Missing Socks</h3><p>Where do all the lost socks go? Luna and Alex follow the tiny footprints…</p></div>
-      <div class="book fade"><img src="pip-cover.jpg?v=4" alt="Book cover: Pip and the Mystery Under the Bed"><span class="tag">BOOK 2 · COMING SOON</span><h3>Pip and the Mystery Under the Bed</h3><p>Something is hiding under Luna's bed — and it's even more scared than she is.</p></div>
-      <div class="book fade"><img src="book3.jpg?v=4" alt="Book 3: a mystery — coming soon"><span class="tag">BOOK 3 · COMING SOON</span><h3>A New Beast Is Coming…</h3><p>Who will Alex and Luna meet next? Stay tuned!</p></div>
+      <div class="book fade"><img src="spike-cover.jpg?v=5" alt="Book cover: Spike and the Missing Socks"><span class="tag">BOOK 1 · COMING SOON</span><h3>Spike and the Missing Socks</h3><p>Where do all the lost socks go? Luna and Alex follow the tiny footprints…</p></div>
+      <div class="book fade"><img src="pip-cover.jpg?v=5" alt="Book cover: Pip and the Mystery Under the Bed"><span class="tag">BOOK 2 · COMING SOON</span><h3>Pip and the Mystery Under the Bed</h3><p>Something is hiding under Luna's bed — and it's even more scared than she is.</p></div>
+      <div class="book fade"><img src="brum-cover.jpg?v=5" alt="Book cover: Brum and the Thousand Sneezes"><span class="tag">BOOK 3 · COMING SOON</span><h3>Brum and the Thousand Sneezes</h3><p>A funny story that teaches you that when you feel scared, breathing slowly and calmly helps a lot.</p></div>
+      <div class="book fade"><img src="book4.jpg?v=5" alt="Book 4: a mystery — coming soon"><span class="tag">BOOK 4 · COMING SOON</span><h3>A New Beast Is Coming…</h3><p>Who will Alex and Luna meet next? Stay tuned!</p></div>
     </div>
     <p class="note">🧦 Every page hides a lost sock — can you find it?</p>
   </div>
@@ -149,6 +152,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <div class="cards">
       <div class="card fade"><img src="spike-card.jpg?v=4" alt="Spike, a small quill-covered Beast holding a striped sock"><div class="body"><h3>Spike</h3><p>A little quill-covered Beast with a brave heart. Socks get snagged on Spike's quills… which might explain where all the lost socks go.</p></div></div>
       <div class="card fade"><img src="pip-card.jpg?v=4" alt="Pip, a small black fluffy Beast with huge amber eyes"><div class="body"><h3>Pip</h3><p>Small, black and fluffy, with huge amber eyes. Pip feels safest in the shadows, especially under children's beds — and is even more scared of you than you are of Pip.</p></div></div>
+      <div class="card fade"><img src="brum-card.jpg?v=5" alt="Brum, a big shaggy reddish-brown Beast covered in wildflowers, with curved horns"><div class="body"><h3>Brum</h3><p>Big, shaggy and covered in wildflowers. Brum looks scary but is the most fearful Beast of all. When Brum gets nervous, golden pollen flies… and everyone nearby starts sneezing!</p></div></div>
       <div class="card fade"><img src="mystery-card.jpg" alt="A mystery Beast — coming soon"><div class="body"><h3>???</h3><p>A new Beast is on the way. Who could it be? Keep your eyes open… and listen closely.</p></div></div>
     </div>
   </div>
@@ -157,7 +161,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 <section class="parch" id="characters">
   <div class="wrap">
     <h2>Meet the Characters</h2>
-    <p class="sub">The kids (and one grandpa) who know the secret.</p>
+    <p class="sub">The kids (and one grandpa) at the heart of every story.</p>
     <div class="people">
       <div class="person fade"><img src="alex.jpg?v=4" alt="Alex"><h3>Alex</h3><p>Curious, quiet, always asking questions.</p></div>
       <div class="person fade"><img src="luna.jpg?v=4" alt="Luna"><h3>Luna</h3><p>Five years old. Sees what grown-ups miss.</p></div>
