@@ -31,7 +31,8 @@
     m.textContent = t.send;
     var d = new FormData(); d.append('email_address', f.email.value); d.append('fields[language]', box.dataset.lang);
     fetch('https://app.kit.com/forms/' + box.dataset.formId + '/subscriptions', { method: 'POST', body: d, headers: { Accept: 'application/json' } })
-      .then(function (r) { if (!r.ok) throw 0; m.textContent = t.ok; f.reset(); })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) { if (j.status === 'failed') throw 0; m.textContent = t.ok; f.reset(); })
       .catch(function () { m.textContent = t.err; });
   });
 })();

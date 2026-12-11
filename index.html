@@ -112,6 +112,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 .fade.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
 </style>
+<link rel="stylesheet" href="kit/kit.css">
 </head>
 <body>
 
@@ -131,7 +132,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
   <img src="hero.jpg?v=5" alt="A glowing magical forest with friendly Beasts — BEASTKIND, They've always been here.">
   <div class="hero-cta">
     <a class="btn" href="#books">📖 Explore the Books</a>
-    <a class="btn ghost" href="#join">✨ Join the waitlist</a>
+    <a class="btn ghost" href="#join">🔍 Free Detective Kit</a>
   </div>
 </div>
 
@@ -196,18 +197,17 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </section>
 
 <section class="parch wait" id="join">
-  <div class="wrap fade">
-    <h2>Be the first to know</h2>
-    <p class="sub">Join the waitlist and we'll email you when the first Beastkind book arrives on Amazon. No spam, ever.</p>
-    <form id="wl" action="https://formsubmit.co/beastkindbooks@gmail.com" method="POST">
+  <div class="wrap fade" id="kitbox" data-lang="en" data-form-id="10316550">
+    <h2>Free Beast Detective Kit</h2>
+    <p class="sub">A badge to cut out, a clue guide, a sock to design and a Spike coloring page. For grown-ups: enter your email and we'll send the kit right away, plus a short note when a new Beastkind book comes out. No spam. Unsubscribe anytime.</p>
+    <form novalidate>
       <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
-      <input type="hidden" name="_subject" value="New Beastkind waitlist signup">
-      <input type="text" name="_honey" style="display:none">
-      <input type="hidden" name="_captcha" value="false">
-      <button class="btn" type="submit">Notify me</button>
+      <select name="year" aria-label="Year of birth" required></select>
+      <label class="adult"><input type="checkbox" name="adult"> I'm a parent, teacher or guardian (18+).</label>
+      <button class="btn" type="submit">Send me the kit</button>
     </form>
-    <div id="msg" role="status"></div>
-    <p class="small">For parents: we only use your email to tell you about new Beastkind books.</p>
+    <div class="kitmsg" role="status"></div>
+    <p class="small">We only use your email to send the kit and, at most, one note per new book. <a href="privacy.html">Privacy</a></p>
   </div>
 </section>
 
@@ -227,14 +227,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
-const f=document.getElementById('wl'),m=document.getElementById('msg');
-f.addEventListener('submit',async ev=>{
-  ev.preventDefault();m.textContent='Sending…';
-  try{
-    const r=await fetch('https://formsubmit.co/ajax/beastkindbooks@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:f.email.value,_subject:'New Beastkind waitlist signup'})});
-    if(!r.ok)throw 0;m.textContent="🎉 You're on the list! We'll let you know when the first book arrives.";f.reset();
-  }catch(e){m.textContent='Oops, something went wrong. Please try again or email beastkindbooks@gmail.com.'}
-});
 </script>
+<script src="kit/kit-form.js"></script>
 </body>
 </html>
