@@ -1,0 +1,4 @@
+#kitbox select{flex:1 1 160px;padding:14px 18px;border-radius:999px;border:2px solid #d8c391;font-size:1rem;font-family:inherit;background:#fff}
+#kitbox .adult{flex:1 1 100%;display:flex;gap:8px;justify-content:center;align-items:center;font-weight:700;font-size:.95rem}
+#kitbox .adult input{width:20px;height:20px;accent-color:#f2b632}
+#kitbox .kitmsg{margin-top:16px;font-weight:700;min-height:1.5em}
