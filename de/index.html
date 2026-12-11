@@ -51,6 +51,8 @@ header{position:sticky;top:0;z-index:50;background:var(--teal);box-shadow:0 2px 
 .lang .menu a{color:#fdf6e3;text-decoration:none;font-weight:700;padding:8px 12px;border-radius:9px}
 .lang .menu a:hover{background:var(--teal2);color:var(--gold2)}
 .lang .menu a.on{background:var(--gold);color:#2a1b00}
+.lang .flag{display:inline-block;width:20px;height:15px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.25);vertical-align:-2px;margin-right:8px;object-fit:cover}
+.lang summary .flag{margin-right:6px}
 .navr{display:flex;align-items:center}
 /* hero */
 .hero{position:relative;background:#1d3b2c}
@@ -134,7 +136,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <nav class="links">
       <a href="#books">Bücher</a><a href="#beasts">Die Beasts</a><a href="#characters">Figuren</a><a href="#watch">Videos</a><a href="#join">Für Eltern</a>
     </nav>
-    <details class="lang"><summary aria-label="Language / Idioma">🌐 DE</summary><div class="menu"><a href="/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de" class="on" aria-current="true">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div></details>
+    <details class="lang"><summary aria-label="Language / Idioma"><img class="flag" src="/flags/de.svg" alt="" width="20" height="15">DE</summary><div class="menu"><a href="/" hreflang="en" lang="en"><img class="flag" src="/flags/en.svg" alt="" width="20" height="15">English</a><a href="/es/" hreflang="es" lang="es"><img class="flag" src="/flags/es.svg" alt="" width="20" height="15">Español</a><a href="/pt/" hreflang="pt" lang="pt"><img class="flag" src="/flags/pt.svg" alt="" width="20" height="15">Português</a><a href="/fr/" hreflang="fr" lang="fr"><img class="flag" src="/flags/fr.svg" alt="" width="20" height="15">Français</a><a href="/de/" hreflang="de" lang="de" class="on" aria-current="true"><img class="flag" src="/flags/de.svg" alt="" width="20" height="15">Deutsch</a><a href="/it/" hreflang="it" lang="it"><img class="flag" src="/flags/it.svg" alt="" width="20" height="15">Italiano</a><a href="/ja/" hreflang="ja" lang="ja"><img class="flag" src="/flags/ja.svg" alt="" width="20" height="15">日本語</a></div></details>
     </div>
   </div>
 </header>
