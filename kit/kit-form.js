@@ -1,22 +1,46 @@
-/* Beastkind – Beast Detective Kit form (EN + ES).
+/* Beastkind – Beast Detective Kit form (EN + ES forms; PT/FR/DE/IT/JA use the EN form).
    Uses a neutral age screen (birth year) + 18+ checkbox (COPPA).
    Each page sets data-form-id (one email-service form per language) and data-lang. */
 (function () {
   var box = document.getElementById('kitbox'); if (!box) return;
-  var es = box.dataset.lang === 'es';
-  var t = es ? {
-    pick: 'Año de nacimiento', send: 'Enviando…',
-    ok: '🎉 ¡Listo! Revisa tu correo: ahí está tu Kit de Detective.',
-    kid: 'Este formulario es para adultos. ¡Pide a tu papá, tu mamá o tu maestra que lo pidan por ti!',
-    err: 'Ups, algo falló. Inténtalo de nuevo o escríbenos a beastkindbooks@gmail.com.',
-    need: 'Elige tu año de nacimiento y marca la casilla.'
-  } : {
-    pick: 'Year of birth', send: 'Sending…',
-    ok: '🎉 Done! Check your inbox: your Detective Kit is on its way.',
-    kid: 'This form is for grown-ups. Ask a parent or teacher to get the kit for you!',
-    err: 'Oops, something went wrong. Please try again or email beastkindbooks@gmail.com.',
-    need: 'Choose your year of birth and tick the box.'
+  var L = {
+    en: { pick: 'Year of birth', send: 'Sending…',
+      ok: '🎉 Done! Check your inbox: your Detective Kit is on its way.',
+      kid: 'This form is for grown-ups. Ask a parent or teacher to get the kit for you!',
+      err: 'Oops, something went wrong. Please try again or email beastkindbooks@gmail.com.',
+      need: 'Choose your year of birth and tick the box.' },
+    es: { pick: 'Año de nacimiento', send: 'Enviando…',
+      ok: '🎉 ¡Listo! Revisa tu correo: ahí está tu Kit de Detective.',
+      kid: 'Este formulario es para adultos. ¡Pide a tu papá, tu mamá o tu maestra que lo pidan por ti!',
+      err: 'Ups, algo falló. Inténtalo de nuevo o escríbenos a beastkindbooks@gmail.com.',
+      need: 'Elige tu año de nacimiento y marca la casilla.' },
+    pt: { pick: 'Ano de nascimento', send: 'Enviando…',
+      ok: '🎉 Pronto! Confira seu e-mail: o Kit de Detetive (em inglês) está a caminho.',
+      kid: 'Este formulário é para adultos. Peça para sua mãe, seu pai ou seu professor pedirem por você!',
+      err: 'Ops, algo deu errado. Tente de novo ou escreva para beastkindbooks@gmail.com.',
+      need: 'Escolha seu ano de nascimento e marque a caixa.' },
+    fr: { pick: 'Année de naissance', send: 'Envoi…',
+      ok: '🎉 C’est fait ! Regardez vos e-mails : le kit de détective (en anglais) arrive.',
+      kid: 'Ce formulaire est pour les adultes. Demande à un parent ou à ton enseignant de le faire pour toi !',
+      err: 'Oups, une erreur est survenue. Réessayez ou écrivez à beastkindbooks@gmail.com.',
+      need: 'Choisissez votre année de naissance et cochez la case.' },
+    de: { pick: 'Geburtsjahr', send: 'Wird gesendet…',
+      ok: '🎉 Fertig! Schauen Sie in Ihr Postfach: Das Detektiv-Set (auf Englisch) ist unterwegs.',
+      kid: 'Dieses Formular ist für Erwachsene. Bitte deine Eltern oder deine Lehrkraft, es für dich auszufüllen!',
+      err: 'Hoppla, etwas ist schiefgelaufen. Bitte erneut versuchen oder an beastkindbooks@gmail.com schreiben.',
+      need: 'Wählen Sie Ihr Geburtsjahr und setzen Sie das Häkchen.' },
+    it: { pick: 'Anno di nascita', send: 'Invio…',
+      ok: '🎉 Fatto! Controlla la posta: il kit del detective (in inglese) sta arrivando.',
+      kid: 'Questo modulo è per gli adulti. Chiedi a un genitore o all’insegnante di farlo per te!',
+      err: 'Ops, qualcosa è andato storto. Riprova o scrivi a beastkindbooks@gmail.com.',
+      need: 'Scegli l’anno di nascita e spunta la casella.' },
+    ja: { pick: '生まれた年', send: '送信中…',
+      ok: '🎉 完了！ メールを確認してください。たんていキット（英語）をお送りしました。',
+      kid: 'このフォームは大人用です。おうちの人や先生にたのんでね！',
+      err: 'エラーが発生しました。もう一度お試しいただくか、beastkindbooks@gmail.com までご連絡ください。',
+      need: '生まれた年を選び、チェックを入れてください。' }
   };
+  var t = L[box.dataset.lang] || L.en;
   var f = box.querySelector('form'), m = box.querySelector('.kitmsg'), sel = f.querySelector('select');
   var y = new Date().getFullYear();
   sel.innerHTML = '<option value="">' + t.pick + '</option>';

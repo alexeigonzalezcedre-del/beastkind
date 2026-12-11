@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beastkind — Albi illustrati sulle Beasts nascoste che sono sempre state qui</title>
+<meta name="description" content="Beastkind è una collana di albi illustrati per bambini dai 3 agli 8 anni. Calzini scomparsi, starnuti improvvisi, rumori sotto il letto… Sono sempre state qui.">
+<meta property="og:title" content="Beastkind — Sono sempre state qui.">
+<meta property="og:description" content="Albi illustrati per bambini dai 3 agli 8 anni e le loro famiglie.">
+<meta property="og:image" content="https://beastkind.com/hero-it.jpg">
+<meta property="og:url" content="https://beastkind.com/it/">
+<meta property="og:locale" content="it_IT">
+<meta name="theme-color" content="#0f3b3a">
+<link rel="icon" href="../favicon.png">
+<link rel="alternate" hreflang="en" href="https://beastkind.com/">
+<link rel="alternate" hreflang="es" href="https://beastkind.com/es/">
+<link rel="alternate" hreflang="pt" href="https://beastkind.com/pt/">
+<link rel="alternate" hreflang="fr" href="https://beastkind.com/fr/">
+<link rel="alternate" hreflang="de" href="https://beastkind.com/de/">
+<link rel="alternate" hreflang="it" href="https://beastkind.com/it/">
+<link rel="alternate" hreflang="ja" href="https://beastkind.com/ja/">
+<link rel="alternate" hreflang="x-default" href="https://beastkind.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0f3b3a;--teal2:#14514e;--gold:#f2b632;--gold2:#ffd772;--cream:#fbf3e2;--ink:#173331}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.gold{font-family:Cinzel,serif;font-weight:800;letter-spacing:.02em;background:linear-gradient(180deg,#fff3b0 0%,#ffd45c 40%,#d98f10 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#ffd96b,#f2a91c);color:#2a1b00;font-weight:800;text-decoration:none;padding:12px 26px;border-radius:999px;border:2px solid #fff1b8;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:rgba(15,59,58,.85);color:#fff;border-color:var(--gold)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--teal);box-shadow:0 2px 12px rgba(0,0,0,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:46px;width:auto}
+.links{display:flex;gap:6px}
+.links a{color:#fdf6e3;text-decoration:none;font-weight:700;padding:8px 12px;border-radius:10px;font-size:.95rem}
+.links a:hover{background:var(--teal2);color:var(--gold2)}
+@media(max-width:820px){.links{display:none}.brand img{height:38px}}
+.lang{position:relative;margin-left:10px}
+.lang summary{list-style:none;cursor:pointer;color:#fdf6e3;font-weight:800;font-size:.9rem;padding:6px 14px;border:1.5px solid var(--gold);border-radius:999px;background:rgba(255,255,255,.08);white-space:nowrap;user-select:none}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary:after{content:" ▾";color:var(--gold2)}
+.lang .menu{position:absolute;right:0;top:calc(100% + 8px);background:var(--teal);border:1.5px solid var(--gold);border-radius:14px;padding:6px;min-width:160px;box-shadow:0 10px 24px rgba(0,0,0,.35);display:flex;flex-direction:column;z-index:60}
+.lang .menu a{color:#fdf6e3;text-decoration:none;font-weight:700;padding:8px 12px;border-radius:9px}
+.lang .menu a:hover{background:var(--teal2);color:var(--gold2)}
+.lang .menu a.on{background:var(--gold);color:#2a1b00}
+.navr{display:flex;align-items:center}
+/* hero */
+.hero{position:relative;background:#1d3b2c}
+.hero img{width:100%;height:min(78vh,720px);object-fit:cover;object-position:center 40%}
+.hero-cta{position:absolute;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:0 12px}
+@media(max-width:600px){.hero img{height:300px}.hero-cta{position:static;background:var(--teal);padding:16px}}
+/* sections */
+section{padding:70px 0}
+.parch{background:radial-gradient(ellipse at center,#fffaf0 0%,#f6e7c8 100%)}
+.forest{background:linear-gradient(180deg,#0f3b3a,#0b2e2d);color:#fdf6e3}
+h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);text-align:center;margin:0 0 10px;letter-spacing:.03em}
+.forest h2{color:var(--gold2)}
+.sub{text-align:center;max-width:640px;margin:0 auto 40px;font-size:1.1rem}
+.rule{display:flex;align-items:center;gap:14px;justify-content:center;margin-bottom:6px}
+.rule:before,.rule:after{content:"";height:2px;width:70px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule:after{transform:scaleX(-1)}
+/* idea */
+.idea{text-align:center}
+.idea p.big{font-family:Fraunces,serif;font-style:italic;font-size:clamp(1.3rem,3vw,1.8rem);max-width:760px;margin:0 auto 14px;color:var(--teal)}
+/* books */
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.book{text-align:center}
+.book img{border-radius:6px 12px 12px 6px;box-shadow:0 14px 28px rgba(0,0,0,.35);transition:transform .2s;margin:0 auto 14px}
+.book:hover img{transform:translateY(-6px) rotate(-1deg)}
+.tag{display:inline-block;background:var(--gold);color:#2a1b00;font-weight:800;font-size:.8rem;padding:4px 14px;border-radius:999px;letter-spacing:.05em}
+.book h3{margin:10px 0 4px;font-size:1.15rem}
+.book p{margin:0;font-size:.95rem}
+@media(max-width:900px){.books{grid-template-columns:repeat(2,1fr);max-width:620px;margin:0 auto}}
+@media(max-width:520px){.books{grid-template-columns:1fr;max-width:300px}}
+.note{text-align:center;margin-top:34px;font-weight:700}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:rgba(255,255,255,.06);border:2px solid rgba(242,182,50,.55);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .body{padding:18px 20px 22px}
+.card h3{font-family:Cinzel,serif;color:var(--gold2);margin:0 0 6px;font-size:1.4rem}
+.card p{margin:0;font-size:.98rem;color:#e8efe9}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
+@media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
+.people{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.person{text-align:center}
+.person .ph{border-radius:18px;border:3px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.2);overflow:hidden;aspect-ratio:1}
+.person img{aspect-ratio:1;object-fit:cover;width:100%}
+.person .ph.soon img{filter:blur(16px) saturate(.8);transform:scale(1.3)}
+.person h3{margin:10px 0 2px;font-family:Cinzel,serif;font-size:1.1rem;color:var(--teal)}
+.person p{margin:0;font-size:.85rem}
+@media(max-width:900px){.people{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.people{grid-template-columns:repeat(2,1fr)}}
+/* watch */
+.watch{position:relative;overflow:hidden;background:#123;padding:90px 0;text-align:center;color:#fff}
+.watch:before{content:"";position:absolute;inset:-20px;background:url(../watch.jpg) center/cover;filter:blur(2px) brightness(.8)}
+.watch .wrap{position:relative}
+.watch .box{background:rgba(10,40,45,.82);border:2px solid var(--gold);border-radius:22px;max-width:560px;margin:0 auto;padding:30px 24px}
+.watch h2{color:var(--gold2)}
+/* waitlist */
+.wait{text-align:center}
+form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:520px;margin:0 auto}
+input[type=email]{flex:1 1 260px;padding:14px 18px;border-radius:999px;border:2px solid #d8c391;font-size:1rem;font-family:inherit;background:#fff}
+input[type=email]:focus{outline:3px solid var(--gold);border-color:var(--gold)}
+#msg{margin-top:16px;font-weight:700;min-height:1.5em}
+.small{font-size:.85rem;opacity:.75;margin-top:8px}
+/* footer */
+footer{background:var(--teal);color:#e8efe9;padding:40px 0 30px;text-align:center}
+footer .brand{justify-content:center;margin-bottom:10px}
+footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
+.social{display:flex;gap:14px;justify-content:center;margin-bottom:16px}
+.social a{width:44px;height:44px;border-radius:50%;background:var(--teal2);display:grid;place-items:center;border:2px solid var(--gold)}
+.social svg{width:22px;height:22px;fill:#fff}
+.fade{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+</style>
+<link rel="stylesheet" href="../kit/kit.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="../logo-gold.png" alt="BEASTKIND"></a>
+    <div class="navr">
+    <nav class="links">
+      <a href="#books">Libri</a><a href="#beasts">Le Beasts</a><a href="#characters">Personaggi</a><a href="#watch">Video</a><a href="#join">Per i genitori</a>
+    </nav>
+    <details class="lang"><summary aria-label="Language / Idioma">🌐 IT</summary><div class="menu"><a href="/" hreflang="en" lang="en">English</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it" class="on" aria-current="true">Italiano</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a></div></details>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <img src="../hero-it.jpg?v=1" alt="Un bosco magico e luminoso con Beasts simpatiche — BEASTKIND, Sono sempre state qui.">
+  <div class="hero-cta">
+    <a class="btn" href="#books">📖 Scopri i libri</a>
+    <a class="btn ghost" href="#join">🔍 Kit del detective gratis</a>
+  </div>
+</div>
+
+<section class="parch idea">
+  <div class="wrap fade">
+    <p class="big">Calzini scomparsi. Starnuti improvvisi. Strani rumori sotto il letto.</p>
+    <p class="sub" style="margin-bottom:0">Gli adulti trovano sempre una spiegazione normale. Alcuni bambini scoprono qualcosa di straordinario. Le Beasts non sono animali né mostri: sono un popolo antico che condivide il nostro mondo da molto prima di noi… e di chi si fidano di più è dei bambini.</p>
+  </div>
+</section>
+
+<section class="parch" id="books" style="padding-top:20px">
+  <div class="wrap">
+    <div class="rule"><span>📖</span></div>
+    <h2>I libri di Beastkind</h2>
+    <p class="sub">Una collana magica di storie illustrate per bambini dai 3 agli 8 anni e le loro famiglie. Ogni libro è un’avventura completa.</p>
+    <div class="books">
+      <div class="book fade"><img src="../spike-cover-it.jpg?v=1" alt="Copertina: Spike e i calzini scomparsi"><span class="tag">LIBRO 1 · PROSSIMAMENTE</span><h3>Spike e i calzini scomparsi</h3><p>Dove finiscono i calzini scomparsi? Luna e Alex seguono le piccole impronte…</p></div>
+      <div class="book fade"><img src="../pip-cover-it.jpg?v=1" alt="Copertina: Pip e il mistero sotto il letto"><span class="tag">LIBRO 2 · PROSSIMAMENTE</span><h3>Pip e il mistero sotto il letto</h3><p>Qualcosa si nasconde sotto il letto di Luna… e ha ancora più paura di lei.</p></div>
+      <div class="book fade"><img src="../brum-cover-it.jpg?v=1" alt="Copertina: Brum e i mille starnuti"><span class="tag">LIBRO 3 · PROSSIMAMENTE</span><h3>Brum e i mille starnuti</h3><p>Una storia divertente che ti insegna che, quando hai paura, respirare piano e con calma aiuta tanto.</p></div>
+      <div class="book fade"><img src="../book4-it.jpg?v=1" alt="Libro 4: un mistero — prossimamente"><span class="tag">LIBRO 4 · PROSSIMAMENTE</span><h3>Sta arrivando una nuova Beast…</h3><p>Chi incontreranno adesso Alex e Luna? Restate sintonizzati!</p></div>
+    </div>
+    <p class="note">🧦 In ogni pagina si nasconde un calzino. Riesci a trovarlo?</p>
+  </div>
+</section>
+
+<section class="forest" id="beasts">
+  <div class="wrap">
+    <h2>Ecco le Beasts</h2>
+    <p class="sub">Sono sempre state qui. Basta sapere dove guardare.</p>
+    <div class="cards">
+      <div class="card fade"><img src="../spike-card.jpg?v=4" alt="Spike, una piccola Beast coperta di aculei con un calzino a righe"><div class="body"><h3>Spike</h3><p>Una piccola Beast coperta di aculei, dal cuore coraggioso. I calzini restano impigliati nei suoi aculei… e questo potrebbe spiegare dove finiscono i calzini scomparsi.</p></div></div>
+      <div class="card fade"><img src="../pip-card.jpg?v=4" alt="Pip, una piccola Beast nera e pelosa con enormi occhi color ambra"><div class="body"><h3>Pip</h3><p>Piccolo, nero e peloso, con enormi occhi color ambra. Pip si sente al sicuro nell’ombra, soprattutto sotto i letti dei bambini… e ha più paura lui di te che tu di lui.</p></div></div>
+      <div class="card fade"><img src="../brum-card.jpg?v=5" alt="Brum, una grande Beast pelosa, castano-rossiccia, coperta di fiori di campo e con corna ricurve"><div class="body"><h3>Brum</h3><p>Grande, peloso e coperto di fiori di campo. Brum sembra spaventoso, ma è la Beast più paurosa di tutte. Quando si agita, vola polline dorato… e tutti quelli vicino iniziano a starnutire!</p></div></div>
+      <div class="card fade"><img src="../mystery-card.jpg" alt="Una Beast misteriosa — prossimamente"><div class="body"><h3>???</h3><p>Una nuova Beast è in arrivo. Chi sarà? Tieni gli occhi aperti… e ascolta bene.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="parch" id="characters">
+  <div class="wrap">
+    <h2>I personaggi</h2>
+    <p class="sub">Alex e Luna… e nuovi amici che conoscerai presto.</p>
+    <div class="people">
+      <div class="person fade"><div class="ph"><img src="../alex.jpg?v=4" alt="Alex"></div><h3>Alex</h3><p>Curioso, tranquillo, sempre pieno di domande.</p></div>
+      <div class="person fade"><div class="ph"><img src="../luna.jpg?v=4" alt="Luna"></div><h3>Luna</h3><p>Ha cinque anni. Vede quello che gli adulti non vedono.</p></div>
+      <div class="person fade"><div class="ph soon"><img src="../nicole.jpg" alt="Un personaggio misterioso — prossimamente"></div></div>
+      <div class="person fade"><div class="ph soon"><img src="../tomy.jpg" alt="Un personaggio misterioso — prossimamente"></div></div>
+      <div class="person fade"><div class="ph soon"><img src="../poto.jpg" alt="Un personaggio misterioso — prossimamente"></div></div>
+      <div class="person fade"><div class="ph soon"><img src="../dante.jpg" alt="Un personaggio misterioso — prossimamente"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="watch" id="watch">
+  <div class="wrap">
+    <div class="box fade">
+      <h2>Guarda le storie</h2>
+      <p>Piccoli momenti, grandi segreti. Segui Beastkind su YouTube (in inglese).</p>
+      <a class="btn" href="https://www.youtube.com/@BeastkindBooks" target="_blank" rel="noopener">▶ Iscriviti su YouTube</a>
+    </div>
+  </div>
+</section>
+
+<section class="parch wait" id="join">
+  <div class="wrap fade" id="kitbox" data-lang="it" data-form-id="10316550">
+    <h2>Kit del detective delle Beasts gratis</h2>
+    <p class="sub">Un tesserino da ritagliare, una guida agli indizi, un calzino da disegnare e una pagina da colorare di Spike. Per gli adulti: scrivete la vostra e-mail e vi mandiamo subito il kit, più un breve avviso quando esce un nuovo libro Beastkind. Niente spam. Disiscrizione in qualsiasi momento. <b>Per ora il kit e le e-mail sono in inglese.</b></p>
+    <form novalidate>
+      <input type="email" name="email" required placeholder="La tua e-mail" aria-label="La tua e-mail">
+      <select name="year" aria-label="Anno di nascita" required></select>
+      <label class="adult"><input type="checkbox" name="adult"> Sono un genitore, insegnante o tutore (18+).</label>
+      <button class="btn" type="submit">Voglio il kit</button>
+    </form>
+    <div class="kitmsg" role="status"></div>
+    <p class="small">Usiamo la tua e-mail solo per inviarti il kit e, al massimo, un avviso per ogni nuovo libro. <a href="../privacy.html" hreflang="en">Privacy (in inglese)</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../logo-gold.png" alt="BEASTKIND" style="height:64px"></a>
+    <p class="tagline">Un mondo di creature nascoste, grandi avventure e amicizie indimenticabili.</p>
+    <div class="social">
+      <a href="https://www.youtube.com/@BeastkindBooks" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
+      <a href="https://www.instagram.com/beastkindbooks/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7.4c-.1-1.7-.5-3.2-1.7-4.4S17.4 1.4 15.7 1.3C14 1.2 10 1.2 8.3 1.3 6.6 1.4 5.1 1.8 3.9 3S2.2 5.7 2.1 7.4C2 9.1 2 14.9 2.1 16.6c.1 1.7.5 3.2 1.7 4.4s2.7 1.6 4.4 1.7c1.7.1 5.7.1 7.4 0 1.7-.1 3.2-.5 4.4-1.7s1.6-2.7 1.7-4.4c.1-1.7.1-7.5 0-9.2z"/></svg></a>
+    </div>
+    <p style="margin:0 0 6px">Albi illustrati per piccoli esploratori, dai 3 agli 8 anni · <a href="mailto:beastkindbooks@gmail.com">beastkindbooks@gmail.com</a></p>
+    <p class="small">© 2026 Beastkind. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+<script src="../kit/kit-form.js"></script>
+<script>document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})});</script>
+</body>
+</html>
