@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Beastkind aloud · Free for teachers and librarians</title>
+<meta name="description" content="Teachers and librarians may read any Beastkind picture book aloud to children for free, in class, at the library and online. Free activities in 7 languages.">
+<meta name="theme-color" content="#0f3b3a">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Nunito:wght@400;700;800&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<script data-goatcounter="https://beastkind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{--teal:#0f3b3a;--teal2:#14514e;--gold:#f2b632;--cream:#fbf3e2;--ink:#173331}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+:lang(ja) body,body.ja{font-family:'Zen Maru Gothic',Nunito,sans-serif}
+a{color:inherit}.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{background:var(--teal);padding:12px 0}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header img{height:44px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tabs button{font:800 14px Nunito,sans-serif;color:#fdf6e3;background:rgba(255,255,255,.08);border:1.5px solid var(--gold);border-radius:999px;padding:6px 12px;cursor:pointer;min-height:36px}
+.tabs button[aria-pressed=true]{background:var(--gold);color:#2a1b00}
+.hero{background:var(--teal2);color:#fdf6e3;padding:42px 0 36px}
+h1{font:700 clamp(30px,5vw,46px)/1.1 Fraunces,serif;margin:0 0 12px;color:#ffd772}
+body.ja h1,body.ja h2{font-family:'Zen Maru Gothic',serif}
+.hero p{font-size:19px;max-width:720px;margin:0}
+section{padding:30px 0}h2{font:700 26px Fraunces,serif;margin:0 0 10px}
+ul{padding-left:22px}li{margin-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.card{background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.06)}.card h3{margin:0 0 6px;font:700 19px Fraunces,serif}
+body.ja .card h3{font-family:'Zen Maru Gothic',serif}
+.btn{display:inline-block;background:linear-gradient(180deg,#ffd96b,#f2a91c);color:#2a1b00;font-weight:800;text-decoration:none;padding:12px 24px;border-radius:999px;margin-top:6px}
+.mail{font-weight:800}
+footer{background:var(--teal);color:#cfe0dd;padding:22px 0;font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../"><img src="../logo-gold.png" alt="BEASTKIND"></a><div class="tabs" id="tabs"></div></div></header>
+<div class="hero"><div class="wrap"><h1 id="t"></h1><p id="lead"></p></div></div>
+<main class="wrap">
+<section><h2 id="hc"></h2><ul id="rules"></ul></section>
+<section><h2 id="ha"></h2><p id="kitp"></p><a class="btn" id="kit" target="_blank" rel="noopener"></a></section>
+<section><h2 id="hq"></h2><div class="cards" id="q"></div></section>
+<section><h2 id="hm"></h2><p id="mail"></p><p class="mail">beastkindbooks@gmail.com</p></section>
+</main>
+<footer>BEASTKIND™ · © 2026 Alexei Cedre · <a href="../">beastkind.com</a></footer>
+<script>
+{
+const T={
+en:{n:'English',t:'Read Beastkind aloud. It’s free.',lead:'Teachers, librarians and reading volunteers: you may read any Beastkind picture book aloud to children, for free, without asking us first.',hc:'What you can do',rules:['Read it in class, at the library, at story time and at reading events.','Read it in a live online class or story time.','Please say the title and “Beastkind, by Alexei Cedre”.','Recordings: only for your own class or library, not public on YouTube or social media (write to us first).','Please don’t copy or share the book’s pages or files.'],ha:'Free activities',kitp:'The Beast Detective Kit: a badge to cut out, a clue guide, a sock to design and a Spike coloring page.',kitb:'Download the kit (PDF)',kit:'../kit/beast-detective-kit-en.pdf',hq:'Questions to talk about',q:[['Spike and the Missing Socks','Have you ever thought someone was bad before you got to know them?'],['Pip and the Mystery Under the Bed','What scares you? Could that thing be scared too?'],['Brum and the Thousand Sneezes','Breathe like Luna: smell the flower… blow out the candle. How do you feel now?']],hm:'Tell us about your reading',mail:'Reading Beastkind at an event? We’d love to hear about it. Write to:'},
+es:{n:'Español',t:'Lee Beastkind en voz alta. Es gratis.',lead:'Maestras, maestros, bibliotecarios y voluntarios de lectura: pueden leer en voz alta cualquier libro de Beastkind a los niños, gratis y sin pedirnos permiso.',hc:'Qué pueden hacer',rules:['Leerlo en clase, en la biblioteca, en la hora del cuento y en eventos de lectura.','Leerlo en una clase o lectura en línea en directo.','Por favor, digan el título y “Beastkind, de Alexei Cedre”.','Grabaciones: solo para su clase o biblioteca, no públicas en YouTube ni en redes (escríbannos antes).','Por favor, no copien ni compartan las páginas ni los archivos del libro.'],ha:'Actividades gratis',kitp:'El Kit de Detective de Beasts: un carnet para recortar, una guía de pistas, un calcetín para diseñar y Spike para colorear.',kitb:'Descargar el kit (PDF)',kit:'../kit/kit-detective-beasts-es.pdf',hq:'Preguntas para conversar',q:[['Spike y los calcetines perdidos','¿Alguna vez pensaste que alguien era malo antes de conocerlo?'],['Pip y el misterio debajo de la cama','¿Qué te da miedo? ¿Y si eso también tiene miedo?'],['Brum y los mil estornudos','Respira como Luna: hueles la flor… soplas la vela. ¿Cómo te sientes ahora?']],hm:'Cuéntennos su lectura',mail:'¿Van a leer Beastkind en un evento? Nos encantaría saberlo. Escríbannos a:'},
+pt:{n:'Português',t:'Leia Beastkind em voz alta. É grátis.',lead:'Professores, bibliotecários e voluntários de leitura: vocês podem ler em voz alta qualquer livro da Beastkind para as crianças, de graça e sem pedir permissão.',hc:'O que vocês podem fazer',rules:['Ler na sala de aula, na biblioteca, na hora do conto e em eventos de leitura.','Ler em uma aula ou contação on-line ao vivo.','Por favor, digam o título e “Beastkind, de Alexei Cedre”.','Gravações: só para a sua turma ou biblioteca, não públicas no YouTube ou nas redes (escrevam para nós antes).','Por favor, não copiem nem compartilhem as páginas ou os arquivos do livro.'],ha:'Atividades grátis',kitp:'O Kit de Detetive de Beasts: um crachá para recortar, um guia de pistas, uma meia para desenhar e o Spike para colorir.',kitb:'Baixar o kit (PDF)',kit:'../kit/kit-detetive-beasts-pt.pdf',hq:'Perguntas para conversar',q:[['Spike e as meias perdidas','Você já achou que alguém era mau antes de conhecê-lo?'],['Pip e o mistério debaixo da cama','Do que você tem medo? E se isso também tiver medo?'],['Brum e os mil espirros','Respire como a Luna: cheire a flor… sopre a vela. Como você se sente agora?']],hm:'Contem para nós',mail:'Vão ler Beastkind em um evento? Adoraríamos saber. Escrevam para:'},
+fr:{n:'Français',t:'Lisez Beastkind à voix haute. C’est gratuit.',lead:'Enseignants, bibliothécaires et bénévoles de lecture : vous pouvez lire à voix haute n’importe quel livre Beastkind aux enfants, gratuitement et sans nous demander.',hc:'Ce que vous pouvez faire',rules:['Le lire en classe, à la médiathèque, à l’heure du conte et lors d’événements de lecture.','Le lire en direct lors d’une classe ou d’une lecture en ligne.','Merci d’annoncer le titre et « Beastkind, d’Alexei Cedre ».','Enregistrements : seulement pour votre classe ou votre médiathèque, pas en public sur YouTube ou les réseaux (écrivez-nous avant).','Merci de ne pas copier ni partager les pages ou les fichiers du livre.'],ha:'Activités gratuites',kitp:'Le kit de détective des Beasts : un badge à découper, un guide des indices, une chaussette à dessiner et un coloriage de Spike.',kitb:'Télécharger le kit (PDF)',kit:'../kit/kit-detective-beasts-fr.pdf',hq:'Questions pour en parler',q:[['Spike et les chaussettes disparues','As-tu déjà pensé que quelqu’un était méchant avant de le connaître ?'],['Pip et le mystère sous le lit','Qu’est-ce qui te fait peur ? Et si cette chose avait peur, elle aussi ?'],['Brum et les mille éternuements','Respire comme Luna : sens la fleur… souffle la bougie. Comment te sens-tu maintenant ?']],hm:'Racontez-nous votre lecture',mail:'Vous lisez Beastkind lors d’un événement (Nuits de la lecture, heure du conte…) ? Nous serions ravis de le savoir. Écrivez-nous :'},
+de:{n:'Deutsch',t:'Beastkind vorlesen. Kostenlos.',lead:'Lehrkräfte, Bibliotheken und Vorlesepaten: Sie dürfen jedes Beastkind-Bilderbuch Kindern kostenlos vorlesen, ohne uns vorher zu fragen.',hc:'Was Sie dürfen',rules:['Im Unterricht, in der Bibliothek, in der Kita und bei Leseaktionen vorlesen.','Live in einer Online-Stunde oder Online-Vorlesestunde vorlesen.','Bitte nennen Sie den Titel und „Beastkind, von Alexei Cedre“.','Aufnahmen: nur für Ihre eigene Klasse oder Bibliothek, nicht öffentlich auf YouTube oder Social Media (schreiben Sie uns vorher).','Bitte kopieren oder teilen Sie keine Seiten oder Dateien des Buchs.'],ha:'Kostenlose Aktivitäten',kitp:'Das Beast-Detektiv-Set: ein Ausweis zum Ausschneiden, ein Spurenführer, eine Socke zum Gestalten und ein Spike-Ausmalbild.',kitb:'Set herunterladen (PDF)',kit:'../kit/beast-detektiv-set-de.pdf',hq:'Fragen zum Gespräch',q:[['Spike und die verschwundenen Socken','Hast du schon einmal gedacht, jemand sei böse, bevor du ihn kennengelernt hast?'],['Pip und das Geheimnis unter dem Bett','Wovor hast du Angst? Und wenn das auch Angst hat?'],['Brum und die tausend Nieser','Atme wie Luna: an der Blume riechen … die Kerze auspusten. Wie fühlst du dich jetzt?']],hm:'Erzählen Sie uns davon',mail:'Lesen Sie Beastkind bei einer Aktion vor, zum Beispiel am Vorlesetag? Wir freuen uns, davon zu hören. Schreiben Sie an:'},
+it:{n:'Italiano',t:'Leggete Beastkind ad alta voce. È gratis.',lead:'Insegnanti, bibliotecari e lettori volontari: potete leggere ad alta voce qualsiasi libro Beastkind ai bambini, gratis e senza chiederci il permesso.',hc:'Cosa potete fare',rules:['Leggerlo in classe, in biblioteca, all’ora del racconto e agli eventi di lettura.','Leggerlo dal vivo in una lezione o lettura online.','Per favore, dite il titolo e “Beastkind, di Alexei Cedre”.','Registrazioni: solo per la vostra classe o biblioteca, non pubbliche su YouTube o sui social (scriveteci prima).','Per favore, non copiate né condividete le pagine o i file del libro.'],ha:'Attività gratis',kitp:'Il kit del detective delle Beasts: un tesserino da ritagliare, una guida agli indizi, un calzino da disegnare e Spike da colorare.',kitb:'Scarica il kit (PDF)',kit:'../kit/kit-detective-beasts-it.pdf',hq:'Domande per parlarne',q:[['Spike e i calzini scomparsi','Hai mai pensato che qualcuno fosse cattivo prima di conoscerlo?'],['Pip e il mistero sotto il letto','Che cosa ti fa paura? E se anche quella cosa avesse paura?'],['Brum e i mille starnuti','Respira come Luna: annusa il fiore… soffia sulla candelina. Come ti senti adesso?']],hm:'Raccontateci la vostra lettura',mail:'Leggete Beastkind a un evento, come Libriamoci? Ci farebbe piacere saperlo. Scriveteci:'},
+ja:{n:'日本語',t:'Beastkind を よみきかせ。無料です。',lead:'先生、図書館の方、読み聞かせボランティアの方へ：Beastkind の絵本は、どれでも無料で子どもたちに読み聞かせできます。事前の連絡は不要です。',hc:'できること',rules:['教室、図書館、おはなし会、読書イベントでの読み聞かせ。','オンラインの授業やおはなし会での、ライブの読み聞かせ。','タイトルと「Beastkind（作：Alexei Cedre）」をお伝えください。','録画：ご自身のクラスや図書館の中だけでご利用ください。YouTube や SNS での公開は、事前にご連絡ください。','本のページやファイルのコピー・共有はご遠慮ください。'],ha:'無料のアクティビティ',kitp:'ビーストたんていキット：切りぬくバッジ、てがかりガイド、くつしたデザイン、スパイクのぬりえ。',kitb:'キットをダウンロード（PDF）',kit:'../kit/beast-tantei-kit-ja.pdf',hq:'おはなしの あとで',q:[['スパイクと きえた くつした','あう まえに、だれかを こわい ひとだと おもったこと ある？'],['ピップと ベッドのしたの なぞ','なにが こわい？ もしかしたら、そっちも こわがっているかも？'],['ブルムと せんかいの くしゃみ','ルナみたいに いきを しよう。はなの においを かいで…… ろうそくを ふーっ。いま どんな きもち？']],hm:'よみきかせの ようすを おしえてください',mail:'イベントで Beastkind を読んでくださる方は、ぜひお知らせください：'}};
+const $=i=>document.getElementById(i);
+function show(k){const t=T[k]||T.en;document.documentElement.lang=k==='pt'?'pt-BR':k;document.body.className=k==='ja'?'ja':'';
+for(const id of ['t','lead','hc','ha','kitp','hq','hm','mail'])$(id).textContent=t[id];
+$('rules').innerHTML='';for(const r of t.rules){const li=document.createElement('li');li.textContent=r;$('rules').appendChild(li)}
+$('kit').textContent=t.kitb;$('kit').href=t.kit;
+$('q').innerHTML='';for(const [h,p] of t.q){const d=document.createElement('div');d.className='card';const a=document.createElement('h3');a.textContent=h;const b=document.createElement('p');b.textContent=p;d.append(a,b);$('q').appendChild(d)}
+document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+if(location.hash.slice(1)!==k)history.replaceState(null,'','#'+k)}
+for(const k in T){const b=document.createElement('button');b.dataset.k=k;b.textContent=T[k].n;b.onclick=()=>show(k);$('tabs').appendChild(b)}
+const h=location.hash.slice(1);const nl=(navigator.language||'en').slice(0,2);
+show(T[h]?h:(T[nl]?nl:'en'));addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(T[k])show(k)});
+}
+</script>
+</body>
+</html>
