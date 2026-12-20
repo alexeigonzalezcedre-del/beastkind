@@ -93,6 +93,11 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .book a.amz:hover:after,.book a.amz:focus-visible:after{opacity:1}
 @media (hover:none){.book a.amz:after{opacity:1}}
 .person .ph.mq{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#24407a,#0e1f4a);font-family:Cinzel,serif;font-size:4.5rem;font-weight:900;color:var(--gold2)}
+.author .in{display:flex;gap:28px;align-items:center;max-width:760px;margin:0 auto;text-align:left}
+.author img{width:150px;height:150px;border-radius:50%;border:4px solid var(--gold);box-shadow:0 8px 18px rgba(0,0,0,.2);flex:none;object-fit:cover}
+.author h2{margin-top:0;text-align:left}
+@media(max-width:600px){.author h2{text-align:center}}
+@media(max-width:600px){.author .in{flex-direction:column;text-align:center}}
 .book a.amz:hover img{box-shadow:0 0 0 3px var(--gold),0 18px 34px rgba(0,0,0,.45)}
 .book a.buy{display:inline-block;margin-top:10px;color:var(--gold);font-weight:800;text-decoration:none;border-bottom:2px solid var(--gold)}
 .book a.buy:hover{color:var(--gold2);border-color:var(--gold2)}
@@ -121,7 +126,7 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .person h3{margin:10px 0 2px;font-family:Cinzel,serif;font-size:1.1rem;color:var(--teal)}
 .person p{margin:0;font-size:.85rem}
 @media(max-width:900px){.people{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:480px){.people{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.people{grid-template-columns:repeat(3,1fr);gap:10px}}
 /* watch */
 .watch{position:relative;overflow:hidden;background:#123;padding:90px 0;text-align:center;color:#fff}
 .watch:before{content:"";position:absolute;inset:-20px;background:url(../watch.jpg) center/cover;filter:blur(2px) brightness(.8)}
@@ -244,6 +249,13 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </section>
 
 
+
+<section class="parch author" id="author">
+  <div class="wrap fade"><div class="in">
+    <img loading="lazy" decoding="async" src="../author.jpg" alt="Alexei Cedre">
+    <div><h2>Sobre el autor</h2><p>Alexei Cedre estudió cine en la Universidad de Panamá y siempre le han gustado las historias de lo que casi no se ve. Beastkind nació de una pregunta sencilla: ¿y si los calcetines perdidos, los estornudos de repente y los ruidos debajo de la cama tuvieran una explicación secreta? Cada libro se escribe primero en español y luego se comparte en siete idiomas.</p><a class="kindle" style="display:inline-block" href="https://www.amazon.com/stores/author/B0HWG8YMHD" target="_blank" rel="noopener">Sigue a Alexei en Amazon →</a></div>
+  </div></div>
+</section>
 
 <footer>
   <div class="wrap">
