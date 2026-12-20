@@ -92,6 +92,8 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .book a.amz{position:relative;display:block;cursor:pointer;text-decoration:none}
 .book a.amz:after{content:attr(data-hint);position:absolute;left:50%;bottom:30px;transform:translateX(-50%);background:var(--gold);color:#2a1b00;font-weight:800;font-size:.85rem;padding:6px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 14px rgba(0,0,0,.35);opacity:0;transition:opacity .2s;pointer-events:none}
 .book a.amz:hover:after,.book a.amz:focus-visible:after{opacity:1}
+@media (hover:none){.book a.amz:after{opacity:1}}
+.person .ph.mq{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,#24407a,#0e1f4a);font-family:Cinzel,serif;font-size:4.5rem;font-weight:900;color:var(--gold2)}
 .book a.amz:hover img{box-shadow:0 0 0 3px var(--gold),0 18px 34px rgba(0,0,0,.45)}
 .book a.buy{display:inline-block;margin-top:10px;color:var(--gold);font-weight:800;text-decoration:none;border-bottom:2px solid var(--gold)}
 .book a.buy:hover{color:var(--gold2);border-color:var(--gold2)}
@@ -109,7 +111,7 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .card p{margin:0;font-size:.98rem;color:#e8efe9}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
 @media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
-.people{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,170px));justify-content:center;gap:16px}
 .person{text-align:center}
 .person .ph{border-radius:18px;border:3px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.2);overflow:hidden;aspect-ratio:1}
 .person img{aspect-ratio:1;object-fit:cover;width:100%}
@@ -152,7 +154,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <a class="brand" href="#top"><img src="../logo-gold.png" alt="BEASTKIND"><span aria-hidden="true" style="align-self:flex-start;margin-left:-9px;margin-top:15px;font-size:10px;font-weight:700;color:#e0b552">™</span></a>
     <div class="navr">
     <nav class="links">
-      <a href="#books">Livres</a><a href="#beasts">Les Beasts</a><a href="#characters">Personnages</a><a href="#watch">Vidéos</a><a href="#join">Parents</a>
+      <a href="#books">Livres</a><a href="#beasts">Les Beasts</a><a href="#characters">Personnages</a><a href="#join">Parents</a>
     </nav>
     <div class="hsoc"><a href="https://www.instagram.com/beastkindbooks/" target="_blank" rel="noopener" aria-label="Instagram @beastkindbooks" title="Instagram"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="dot" cx="17.4" cy="6.6" r="1.2"/></svg></a><a href="https://www.facebook.com/1538969855960662" target="_blank" rel="noopener" aria-label="Facebook Beastkind Books" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2H7.5v3.6h2.8V22H14v-9.9h2.8l.4-3.6H14z"/></svg></a><a href="https://www.tiktok.com/@beastkind.books" target="_blank" rel="noopener" aria-label="TikTok @beastkind.books" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
     <details class="lang"><summary aria-label="Language / Idioma"><img class="flag" src="/flags/fr.svg" alt="" width="20" height="15">FR</summary><div class="menu"><a href="/" hreflang="en" lang="en"><img class="flag" src="/flags/en.svg" alt="" width="20" height="15">English</a><a href="/es/" hreflang="es" lang="es"><img class="flag" src="/flags/es.svg" alt="" width="20" height="15">Español</a><a href="/pt/" hreflang="pt" lang="pt"><img class="flag" src="/flags/pt.svg" alt="" width="20" height="15">Português</a><a href="/fr/" hreflang="fr" lang="fr" class="on" aria-current="true"><img class="flag" src="/flags/fr.svg" alt="" width="20" height="15">Français</a><a href="/de/" hreflang="de" lang="de"><img class="flag" src="/flags/de.svg" alt="" width="20" height="15">Deutsch</a><a href="/it/" hreflang="it" lang="it"><img class="flag" src="/flags/it.svg" alt="" width="20" height="15">Italiano</a><a href="/ja/" hreflang="ja" lang="ja"><img class="flag" src="/flags/ja.svg" alt="" width="20" height="15">日本語</a></div></details>
@@ -161,7 +163,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </header>
 
 <div class="hero" id="top">
-  <img src="../hero-fr.jpg?v=1" alt="Une forêt magique et lumineuse avec des Beasts sympathiques — BEASTKIND, Elles ont toujours été là.">
+  <img src="../hero-fr.jpg?v=7" alt="Une forêt magique et lumineuse avec des Beasts sympathiques — BEASTKIND, Elles ont toujours été là.">
   <div class="hero-cta">
     <a class="btn" href="#books">📖 Voir les livres</a>
     <a class="btn ghost" href="#join">🔍 Kit de détective gratuit</a>
@@ -181,49 +183,10 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>Les livres Beastkind</h2>
     <p class="sub">Une collection magique d’histoires illustrées pour les enfants de 3 à 8 ans et leurs familles. Chaque livre, une nouvelle aventure. Et il y a toujours d’autres Beasts à découvrir.</p>
     <div class="books">
-      <div class="book fade"><img src="../spike-cover-fr.jpg?v=1" alt="Couverture : Spike et les chaussettes disparues"><span class="tag">LIVRE 1 · BIENTÔT</span><h3>Spike et les chaussettes disparues</h3><p>Où vont toutes les chaussettes perdues ? Luna et Alex suivent les petites empreintes…</p></div>
-      <div class="book fade"><img src="../pip-cover-fr.jpg?v=1" alt="Couverture : Pip et le mystère sous le lit"><span class="tag">LIVRE 2 · BIENTÔT</span><h3>Pip et le mystère sous le lit</h3><p>Quelque chose se cache sous le lit de Luna… et cette chose a encore plus peur qu’elle.</p></div>
-      <div class="book fade"><img src="../brum-cover-fr.jpg?v=1" alt="Couverture : Brum et les mille éternuements"><span class="tag">LIVRE 3 · BIENTÔT</span><h3>Brum et les mille éternuements</h3><p>Une histoire drôle qui t’apprend que, quand tu as peur, respirer lentement et calmement aide beaucoup.</p></div>
-      <div class="book fade"><img src="../book4-fr.jpg?v=1" alt="Livre 4 : un mystère — bientôt"><span class="tag">LIVRE 4 · BIENTÔT</span><h3>Une nouvelle Beast arrive…</h3><p>Qui Alex et Luna vont-ils rencontrer ? À suivre !</p></div>
-    </div>
-    <p class="note">🧦 Chaque page cache une chaussette perdue. Sauras-tu la trouver ?</p>
-  </div>
-</section>
-
-<section class="forest" id="beasts">
-  <div class="wrap">
-    <h2>Voici les Beasts</h2>
-    <p class="sub">Elles ont toujours été là. Il suffit de savoir où regarder.</p>
-    <div class="cards">
-      <div class="card fade"><img src="../spike-card.jpg?v=4" alt="Spike, une petite Beast couverte de piquants qui tient une chaussette rayée"><div class="body"><h3>Spike</h3><p>Une petite Beast couverte de piquants, au cœur courageux. Les chaussettes restent accrochées à ses piquants… ce qui pourrait expliquer où vont les chaussettes perdues.</p></div></div>
-      <div class="card fade"><img src="../pip-card.jpg?v=4" alt="Pip, une petite Beast noire et toute douce aux immenses yeux ambrés"><div class="body"><h3>Pip</h3><p>Petit, noir et tout doux, avec d’immenses yeux ambrés. Pip se sent en sécurité dans l’ombre, surtout sous les lits des enfants… et il a encore plus peur de toi que toi de lui.</p></div></div>
-      <div class="card fade"><img src="../brum-card.jpg?v=5" alt="Brum, une grande Beast poilue, brun-roux, couverte de fleurs des champs et aux cornes recourbées"><div class="body"><h3>Brum</h3><p>Grand, poilu et couvert de fleurs des champs. Brum a l’air effrayant, mais c’est la Beast la plus peureuse de toutes. Quand il est nerveux, du pollen doré s’envole… et tout le monde autour se met à éternuer !</p></div></div>
-      <div class="card fade"><img src="../mystery-card.jpg" alt="Une Beast mystérieuse — bientôt"><div class="body"><h3>???</h3><p>Une nouvelle Beast arrive. Qui est-ce ? Ouvre bien les yeux… et tends l’oreille.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="parch" id="characters">
-  <div class="wrap">
-    <h2>Les personnages</h2>
-    <p class="sub">Alex et Luna… et de nouveaux amis que tu rencontreras bientôt.</p>
-    <div class="people">
-      <div class="person fade"><div class="ph"><img src="../alex.jpg?v=4" alt="Alex"></div><h3>Alex</h3><p>Curieux, calme, toujours plein de questions.</p></div>
-      <div class="person fade"><div class="ph"><img src="../luna.jpg?v=4" alt="Luna"></div><h3>Luna</h3><p>Cinq ans. Elle voit ce que les adultes ne voient pas.</p></div>
-      <div class="person fade"><div class="ph soon"><img src="../nicole.jpg" alt="Un personnage mystérieux — bientôt"></div></div>
-      <div class="person fade"><div class="ph soon"><img src="../tomy.jpg" alt="Un personnage mystérieux — bientôt"></div></div>
-      <div class="person fade"><div class="ph soon"><img src="../poto.jpg" alt="Un personnage mystérieux — bientôt"></div></div>
-      <div class="person fade"><div class="ph soon"><img src="../dante.jpg" alt="Un personnage mystérieux — bientôt"></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="watch" id="watch">
-  <div class="wrap">
-    <div class="box fade">
-      <h2>Regarde les histoires</h2>
-      <p>Petits moments, grands secrets. Suis Beastkind sur YouTube (en anglais).</p>
-      <a class="btn" href="https://www.youtube.com/@BeastkindBooks" target="_blank" rel="noopener">▶ S’abonner sur YouTube</a>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../spike-cover-fr.jpg?v=1" alt="Couverture : Spike et les chaussettes disparues"><span class="tag">LIVRE 1 · BIENTÔT</span><h3>Spike et les chaussettes disparues</h3><p>Où vont toutes les chaussettes perdues ? Luna et Alex suivent les petites empreintes…</p></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../pip-cover-fr.jpg?v=1" alt="Couverture : Pip et le mystère sous le lit"><span class="tag">LIVRE 2 · BIENTÔT</span><h3>Pip et le mystère sous le lit</h3><p>Quelque chose se cache sous le lit de Luna… et cette chose a encore plus peur qu’elle.</p></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-fr.jpg?v=1" alt="Couverture : Brum et les mille éternuements"><span class="tag">LIVRE 3 · BIENTÔT</span><a class="kindle" href="#join">🔔 Prévenez-moi à sa sortie →</a><h3>Brum et les mille éternuements</h3><p>Une histoire drôle qui t’apprend que, quand tu as peur, respirer lentement et calmement aide beaucoup.</p></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../book4-fr.jpg?v=1" alt="Livre 4 : un mystère — bientôt"><span class="tag">LIVRE 4 · BIENTÔT</span><h3>Une nouvelle Beast arrive…</h3><p>Qui Alex et Luna vont-ils rencontrer ? À suivre !</p></div>
     </div>
   </div>
 </section>
@@ -242,6 +205,33 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <p class="small">Nous utilisons votre e-mail uniquement pour envoyer le kit et, au plus, un message par nouveau livre. <a href="../privacy.html" hreflang="en">Confidentialité (en anglais)</a></p>
   </div>
 </section>
+
+<section class="forest" id="beasts">
+  <div class="wrap">
+    <h2>Voici les Beasts</h2>
+    <p class="sub">Elles ont toujours été là. Il suffit de savoir où regarder.</p>
+    <div class="cards">
+      <div class="card fade"><img loading="lazy" decoding="async" src="../spike-card.jpg?v=4" alt="Spike, une petite Beast couverte de piquants qui tient une chaussette rayée"><div class="body"><h3>Spike</h3><p>Une petite Beast timide, couverte de piquants, qui collectionne les chaussettes perdues. Les chaussettes restent accrochées à ses piquants… ce qui pourrait expliquer où vont les chaussettes perdues.</p></div></div>
+      <div class="card fade"><img loading="lazy" decoding="async" src="../pip-card.jpg?v=4" alt="Pip, une petite Beast noire et toute douce aux immenses yeux ambrés"><div class="body"><h3>Pip</h3><p>Petit, noir et tout doux, avec d’immenses yeux ambrés. Pip se sent en sécurité dans l’ombre, surtout sous les lits des enfants… et il a encore plus peur de toi que toi de lui.</p></div></div>
+      <div class="card fade"><img loading="lazy" decoding="async" src="../brum-card.jpg?v=5" alt="Brum, une grande Beast poilue, brun-roux, couverte de fleurs des champs et aux cornes recourbées"><div class="body"><h3>Brum</h3><p>Grand, poilu et couvert de fleurs des champs. Brum a l’air effrayant, mais c’est la Beast la plus peureuse de toutes. Quand il est nerveux, du pollen doré s’envole… et tout le monde autour se met à éternuer !</p></div></div>
+      <div class="card fade"><img loading="lazy" decoding="async" src="../mystery-card.jpg" alt="Une Beast mystérieuse — bientôt"><div class="body"><h3>???</h3><p>Une nouvelle Beast arrive. Qui est-ce ? Ouvre bien les yeux… et tends l’oreille.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="parch" id="characters">
+  <div class="wrap">
+    <h2>Les personnages</h2>
+    <p class="sub">Alex et Luna… et de nouveaux amis que tu rencontreras bientôt.</p>
+    <div class="people">
+      <div class="person fade"><div class="ph"><img loading="lazy" decoding="async" src="../alex.jpg?v=4" alt="Alex"></div><h3>Alex</h3><p>Le détective : curieux, malin, toujours plein de questions.</p></div>
+      <div class="person fade"><div class="ph"><img loading="lazy" decoding="async" src="../luna.jpg?v=4" alt="Luna"></div><h3>Luna</h3><p>Cinq ans. Elle voit ce que les adultes ne voient pas.</p></div>
+      <div class="person fade"><div class="ph mq">?</div><h3>???</h3><p>D'autres amis bientôt…</p></div>
+    </div>
+  </div>
+</section>
+
+
 
 <footer>
   <div class="wrap">
