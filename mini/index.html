@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La guía de tu librito · Beastkind</title>
+<title>Your little book in color · Beastkind</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0f3b3a">
 <link rel="icon" href="../favicon.png">
@@ -35,44 +35,67 @@ video{display:block;width:calc(100% + 40px);aspect-ratio:16/9;margin:18px -20px 
 .steps li{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center}
 .steps svg{width:112px;display:block;background:#e4efe8;border-radius:12px}
 .steps b{display:block;font-size:18px}
+:lang(es) [data-l=en],:lang(en) [data-l=es]{display:none}
 </style>
 </head>
 <body>
 <div class="w">
-<div class="top"><a href="../es/"><img src="../logo-gold.png" alt="Beastkind"></a></div>
-<h1>Así se ve tu librito pintado</h1>
-<p>Copia estos colores o inventa los tuyos.</p>
-<div class="g" tabindex="0" role="region" aria-label="Las páginas pintadas, desliza para verlas">
-<img src="g1.jpg" width="660" height="1020" alt="Portada: Álex con su lupa">
-<img src="g2.jpg" width="660" height="1020" alt="La lavadora con un calcetín rojo">
-<img src="g3.jpg" width="660" height="1020" alt="Spike dormido en su cesta de calcetines" loading=lazy>
-<img src="g4.jpg" width="660" height="1020" alt="Unos ojitos debajo de la cama" loading=lazy>
-<img src="g5.jpg" width="660" height="1020" alt="Pip se asoma debajo de la cama" loading=lazy>
-<img src="g6.jpg" width="660" height="1020" alt="Una cortina roja cerrada" loading=lazy>
-<img src="g7.jpg" width="660" height="1020" alt="Brum abrazado a un árbol, tras la ventana" loading=lazy>
-</div>
-<p>Desliza para ver las 7 páginas.</p>
+<div class="top"><a href="../"><img src="../logo-gold.png" alt="Beastkind"></a><button id="lang" type="button">Español</button></div>
+<h1><span data-l="en">Here’s your little book in color</span><span data-l="es">Así se ve tu librito pintado</span></h1>
+<p><span data-l="en">Copy these colors or make up your own.</span><span data-l="es">Copia estos colores o inventa los tuyos.</span></p>
+<div data-l="en"><div class="g" tabindex="0" role="region" aria-label="The colored pages, swipe to see them">
+<img src="en1.jpg" width="660" height="1020" alt="Cover: Alex with his magnifying glass" loading="lazy">
+<img src="en2.jpg" width="660" height="1020" alt="A washing machine with a red sock on top" loading="lazy">
+<img src="en3.jpg" width="660" height="1020" alt="Spike asleep in his basket of socks" loading="lazy">
+<img src="en4.jpg" width="660" height="1020" alt="Two little eyes under the bed" loading="lazy">
+<img src="en5.jpg" width="660" height="1020" alt="Pip peeking out under the bed" loading="lazy">
+<img src="en6.jpg" width="660" height="1020" alt="A closed red curtain" loading="lazy">
+<img src="en7.jpg" width="660" height="1020" alt="Brum hugging a tree outside the window" loading="lazy">
+</div></div>
+<div data-l="es"><div class="g" tabindex="0" role="region" aria-label="Las páginas pintadas, desliza para verlas">
+<img src="es1.jpg" width="660" height="1020" alt="Portada: Álex con su lupa" loading="lazy">
+<img src="es2.jpg" width="660" height="1020" alt="La lavadora con un calcetín rojo" loading="lazy">
+<img src="es3.jpg" width="660" height="1020" alt="Spike dormido en su cesta de calcetines" loading="lazy">
+<img src="es4.jpg" width="660" height="1020" alt="Unos ojitos debajo de la cama" loading="lazy">
+<img src="es5.jpg" width="660" height="1020" alt="Pip se asoma debajo de la cama" loading="lazy">
+<img src="es6.jpg" width="660" height="1020" alt="Una cortina roja cerrada" loading="lazy">
+<img src="es7.jpg" width="660" height="1020" alt="Brum abrazado a un árbol, tras la ventana" loading="lazy">
+</div></div>
+<p><span data-l="en">Swipe to see all 7 pages.</span><span data-l="es">Desliza para ver las 7 páginas.</span></p>
 </div>
 <div class="w">
-<h2>¿Quién te lo dejó?</h2>
+<h2><span data-l="en">Who left it for you?</span><span data-l="es">¿Quién te lo dejó?</span></h2>
 <video controls playsinline preload="metadata" poster="../hello/poster.jpg" src="../hello/hello.mp4"></video>
-<p>Soy Alexei. Te traje la comida y, entre entrega y entrega, creé Beastkind, un mundo de fantasía para niños de 3 a 8 años.</p>
+<p><span data-l="en">I’m Alexei. I brought your food, and between deliveries I created Beastkind, a fantasy world for children ages 3 to 8.</span><span data-l="es">Soy Alexei. Te traje la comida y, entre entrega y entrega, creé Beastkind, un mundo de fantasía para niños de 3 a 8 años.</span></p>
 </div>
 <div class="books"><div class="w">
-<h2>Sus historias completas</h2>
-<div class="two">
+<h2><span data-l="en">Read their full stories</span><span data-l="es">Sus historias completas</span></h2>
+<div data-l="en"><div class="two">
+<a class="n" href="https://www.amazon.com/dp/B0HVWN4C17"><img src="../spike-cover.jpg" alt="Spike and the Missing Socks"><span class="b">See Spike</span></a>
+<a class="n" href="https://www.amazon.com/dp/B0HVYL1DX3"><img src="../pip-cover.jpg" alt="Pip and the Mystery Under the Bed"><span class="b">See Pip</span></a></div></div>
+<div data-l="es"><div class="two">
 <a class="n" href="https://www.amazon.com/dp/B0HVWTFHWY"><img src="../spike-cover-es.jpg" alt="Spike y los calcetines perdidos"><span class="b">Ver a Spike</span></a>
-<a class="n" href="https://www.amazon.com/dp/B0HVYRCDQX"><img src="../pip-cover-es.jpg" alt="Pip y el misterio debajo de la cama"><span class="b">Ver a Pip</span></a></div>
-<h2 style="margin-top:34px">¿Quieres hacer otro?</h2>
-<p>Para un hermano, un primo o la clase.</p>
-<a class="b k" href="minilibro-beastkind-es.pdf">Imprimir el librito gratis</a>
+<a class="n" href="https://www.amazon.com/dp/B0HVYRCDQX"><img src="../pip-cover-es.jpg" alt="Pip y el misterio debajo de la cama"><span class="b">Ver a Pip</span></a></div></div>
+<h2 style="margin-top:34px"><span data-l="en">Want to make another one?</span><span data-l="es">¿Quieres hacer otro?</span></h2>
+<p><span data-l="en">For a brother, a sister, a cousin or the whole class.</span><span data-l="es">Para un hermano, un primo o la clase.</span></p>
+<a class="b k" data-l="en" href="mini-book-beastkind-en.pdf">Print the free mini book</a>
+<a class="b k" data-l="es" href="minilibro-beastkind-es.pdf">Imprimir el librito gratis</a>
 <ol class="steps">
-<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M20 20h120v70H20z" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M50 20v70M80 20v70M110 20v70M20 55h30M110 55h30" stroke="#0f3b3a" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/><path d="M50 55h60" stroke="#c8402a" stroke-width="4"/></svg><div><b>1. Imprime y marca</b>Una hoja carta, al 100 %, por una sola cara. Dobla por todas las líneas y vuelve a abrirla.</div></li>
-<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M50 20h60v70H50z" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M80 20v70M80 55h30" stroke="#0f3b3a" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/><path d="M50 55h30" stroke="#c8402a" stroke-width="4" fill="none"/><path d="M14 55h26m-8-8l8 8-8 8" stroke="#c8402a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>2. Corta el centro</b>Dobla la hoja a la mitad, como una tarjeta. Un adulto corta la línea continua, desde el doblez hasta la marca siguiente. No cortes más.</div></li>
-<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M30 55h25l25-20 25 20h25M55 55l25 20 25-20" stroke="#0f3b3a" stroke-width="4" fill="#fff" stroke-linejoin="round"/><path d="M4 55h18m-7-7l7 7-7 7M156 55h-18m7-7l-7 7 7 7" stroke="#c8402a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>3. Empuja las puntas</b>Abre la hoja y dóblala a lo largo, con los dibujos por fuera. Empuja las dos puntas hacia el centro: el corte se abre.</div></li>
-<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M52 16h52v80H52z" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M104 16l5 3v80l-5-3M109 19l5 3v80l-5-3" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M64 36h28M68 46h20" stroke="#f2b632" stroke-width="5" stroke-linecap="round"/></svg><div><b>4. Ciérralo</b>Junta todas las páginas hacia un lado, con la portada delante. ¡Ya es un librito!</div></li>
+<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M20 20h120v70H20z" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M50 20v70M80 20v70M110 20v70M20 55h30M110 55h30" stroke="#0f3b3a" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/><path d="M50 55h60" stroke="#c8402a" stroke-width="4"/></svg><div><b><span data-l="en">1. Print and crease</span><span data-l="es">1. Imprime y marca</span></b><span data-l="en">One letter-size sheet, at 100%, on one side only. Fold along every line, then open it again.</span><span data-l="es">Una hoja carta, al 100 %, por una sola cara. Dobla por todas las líneas y vuelve a abrirla.</span></div></li>
+<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M50 20h60v70H50z" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M80 20v70M80 55h30" stroke="#0f3b3a" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/><path d="M50 55h30" stroke="#c8402a" stroke-width="4" fill="none"/><path d="M14 55h26m-8-8l8 8-8 8" stroke="#c8402a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b><span data-l="en">2. Cut the middle</span><span data-l="es">2. Corta el centro</span></b><span data-l="en">Fold the sheet in half, like a card. A grown-up cuts the solid line, from the fold to the next crease. Stop there.</span><span data-l="es">Dobla la hoja a la mitad, como una tarjeta. Un adulto corta la línea continua, desde el doblez hasta la marca siguiente. No cortes más.</span></div></li>
+<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M30 55h25l25-20 25 20h25M55 55l25 20 25-20" stroke="#0f3b3a" stroke-width="4" fill="#fff" stroke-linejoin="round"/><path d="M4 55h18m-7-7l7 7-7 7M156 55h-18m7-7l-7 7 7 7" stroke="#c8402a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b><span data-l="en">3. Push the ends</span><span data-l="es">3. Empuja las puntas</span></b><span data-l="en">Open the sheet and fold it lengthwise, with the pictures on the outside. Push both ends toward the middle and the cut pops open.</span><span data-l="es">Abre la hoja y dóblala a lo largo, con los dibujos por fuera. Empuja las dos puntas hacia el centro: el corte se abre.</span></div></li>
+<li><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M52 16h52v80H52z" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M104 16l5 3v80l-5-3M109 19l5 3v80l-5-3" stroke="#0f3b3a" stroke-width="2.5" fill="#fff" stroke-linejoin="round"/><path d="M64 36h28M68 46h20" stroke="#f2b632" stroke-width="5" stroke-linecap="round"/></svg><div><b><span data-l="en">4. Close it</span><span data-l="es">4. Ciérralo</span></b><span data-l="en">Fold all the pages to one side, with the cover in front. It’s a book!</span><span data-l="es">Junta todas las páginas hacia un lado, con la portada delante. ¡Ya es un librito!</span></div></li>
 </ol>
-<a class="b k" href="../es/#join" style="margin-top:26px">Llévate gratis el Kit de Detective</a>
+<a class="b k" data-l="en" href="../kit/" style="margin-top:26px">Get the free Beast Detective Kit</a>
+<a class="b k" data-l="es" href="../es/#join" style="margin-top:26px">Llévate gratis el Kit de Detective</a>
 </div></div>
+<script>
+{
+const r=document.documentElement,b=document.getElementById('lang');
+const set=l=>{r.lang=l;b.textContent=l==='es'?'English':'Español'};
+b.addEventListener('click',()=>set(r.lang==='es'?'en':'es'));
+if(new URLSearchParams(location.search).has('es'))set('es');
+}
+</script>
 </body>
 </html>
