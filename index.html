@@ -146,7 +146,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 .fade.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
 </style>
-<link rel="stylesheet" href="kit/kit.css">
+<link rel="stylesheet" href="kit/kit.css?v=2">
   <script data-goatcounter="https://beastkind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script type="application/ld+json">
 {
@@ -271,21 +271,29 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <div class="books">
       <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HVWN4C17" target="_blank" rel="noopener" data-hint="Buy on Amazon" aria-label="Buy on Amazon"><img loading="lazy" decoding="async" src="spike-cover.jpg?v=4" alt="Book cover: Spike and the Missing Socks"></a><span class="tag">BOOK 1 · AVAILABLE NOW</span><a class="kindle" href="https://www.amazon.com/dp/B0HW2T174B" target="_blank" rel="noopener">📱 Also on Kindle →</a><h3>Spike and the Missing Socks</h3><p>Where do all the lost socks go? Luna and Alex follow the tiny footprints…</p><a href="/books/spike-and-the-missing-socks/" class="more" aria-label="More about this book: Spike and the Missing Socks">More about this book →</a></div>
       <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HVYL1DX3" target="_blank" rel="noopener" data-hint="Buy on Amazon" aria-label="Buy on Amazon"><img loading="lazy" decoding="async" src="pip-cover.jpg?v=4" alt="Book cover: Pip and the Mystery Under the Bed"></a><span class="tag">BOOK 2 · AVAILABLE NOW</span><a class="kindle" href="https://www.amazon.com/dp/B0HW2KJN68" target="_blank" rel="noopener">📱 Also on Kindle →</a><h3>Pip and the Mystery Under the Bed</h3><p>Something is hiding under Luna's bed — and it's even more scared than she is.</p><a href="/books/pip-and-the-mystery-under-the-bed/" class="more" aria-label="More about this book: Pip and the Mystery Under the Bed">More about this book →</a></div>
-      <div class="book fade"><img loading="lazy" decoding="async" src="brum-cover.jpg?v=5" alt="Book cover: Brum and the Thousand Sneezes"><span class="tag">BOOK 3 · JANUARY 1</span><a class="kindle" href="#join">🔔 Tell me when it's out →</a><h3>Brum and the Thousand Sneezes</h3><p>A funny story that teaches you that when you feel scared, breathing slowly and calmly helps a lot.</p><a href="/books/brum-and-the-thousand-sneezes/" class="more" aria-label="More about this book: Brum and the Thousand Sneezes">More about this book →</a></div>
+      <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HTKT2K8Y" target="_blank" rel="noopener" data-hint="Pre-order on Kindle" aria-label="Pre-order on Kindle: Brum"><img loading="lazy" decoding="async" src="brum-cover.jpg?v=5" alt="Book cover: Brum and the Thousand Sneezes"></a><span class="tag">BOOK 3 · JANUARY 1</span><a class="kindle" href="https://www.amazon.com/dp/B0HTKT2K8Y" target="_blank" rel="noopener">📱 Pre-order on Kindle →</a><a class="kindle" href="#brum">🔔 Tell me when it's out →</a><h3>Brum and the Thousand Sneezes</h3><p>A funny story that teaches you that when you feel scared, breathing slowly and calmly helps a lot.</p><a href="/books/brum-and-the-thousand-sneezes/" class="more" aria-label="More about this book: Brum and the Thousand Sneezes">More about this book →</a></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="book4.jpg?v=5" alt="Book 4: a mystery — coming soon"><span class="tag">BOOK 4 · COMING SOON</span><h3>A New Beast Is Coming…</h3><p>Who will Alex and Luna meet next? Stay tuned!</p></div>
     </div>
   </div>
 </section>
 
 <section class="parch wait" id="join">
+  <span id="brum"></span>
   <div class="wrap fade" id="kitbox" data-lang="en" data-form-id="10316550">
+    <div class="for-kit">
     <h2>Free Beast Detective Kit</h2>
     <p class="sub">A badge to cut out, a clue guide, a sock to design and a Spike coloring page. For grown-ups: enter your email and we'll send the kit right away, plus a short note when a new Beastkind book comes out. No spam. Unsubscribe anytime.</p>
+    </div>
+    <div class="for-brum">
+    <img src="brum-cover.jpg?v=5" width="150" height="150" alt="">
+    <h2>🔔 We'll tell you when Brum is out</h2>
+    <p class="sub"><em>Brum and the Thousand Sneezes</em> arrives on January 1. For grown-ups: leave your email and we'll write to you that day. As a gift, you get the free Beast Detective Kit right away. No spam. Unsubscribe anytime.</p>
+    </div>
     <form novalidate>
       <input type="email" name="email" required placeholder="Your email" aria-label="Your email">
       <select name="year" aria-label="Year of birth" required></select>
       <label class="adult"><input type="checkbox" name="adult"> I'm a parent, teacher or guardian (18+).</label>
-      <button class="btn" type="submit">Send me the kit</button>
+      <button class="btn" type="submit"><span class="for-kit">Send me the kit</span><span class="for-brum">Tell me about Brum</span></button>
     </form>
     <div class="kitmsg" role="status"></div>
     <p class="small">We only use your email to send the kit and, at most, one note per new book. <a href="privacy.html">Privacy</a></p>
@@ -345,7 +353,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 </script>
-<script src="kit/kit-form.js"></script>
+<script src="kit/kit-form.js?v=2"></script>
 <script>document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 <script>
 (function(){function go(){var h=location.hash;if(!h||h.length<2)return;var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'auto',block:'start'});}
