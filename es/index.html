@@ -147,7 +147,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 .fade.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
 </style>
-<link rel="stylesheet" href="../kit/kit.css?v=2">
+<link rel="stylesheet" href="../kit/kit.css?v=3">
   <script data-goatcounter="https://beastkind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script type="application/ld+json">
 {
@@ -278,23 +278,15 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
   </div>
 </section>
 
-<section class="parch wait" id="join">
-  <span id="brum"></span>
+<span id="brum"></span><section class="parch wait" id="join">
   <div class="wrap fade" id="kitbox" data-lang="es" data-form-id="10316558">
-    <div class="for-kit">
     <h2>Kit de Detective de Beasts gratis</h2>
     <p class="sub">Un carnet para recortar, una guía de pistas, un calcetín para diseñar y una página para colorear de Spike. Para adultos: escribe tu correo y te mandamos el kit enseguida, y un aviso corto cuando salga un libro nuevo de Beastkind. Sin spam. Puedes darte de baja cuando quieras.</p>
-    </div>
-    <div class="for-brum">
-    <img src="../brum-cover-es.jpg?v=1" width="150" height="150" alt="">
-    <h2>🔔 Te avisamos cuando salga Brum</h2>
-    <p class="sub"><em>Brum y los mil estornudos</em> llega el 1 de enero. Para adultos: deja tu correo y te escribimos ese día. De regalo, te llevas enseguida el Kit de Detective gratis. Sin spam. Puedes darte de baja cuando quieras.</p>
-    </div>
     <form novalidate>
       <input type="email" name="email" required placeholder="Tu correo" aria-label="Tu correo">
       <select name="year" aria-label="Año de nacimiento" required></select>
       <label class="adult"><input type="checkbox" name="adult"> Soy padre, madre, docente o tutor (18+).</label>
-      <button class="btn" type="submit"><span class="for-kit">Envíame el kit</span><span class="for-brum">Avísame de Brum</span></button>
+      <button class="btn" type="submit">Envíame el kit</button>
     </form>
     <div class="kitmsg" role="status"></div>
     <p class="small">Solo usamos tu correo para mandarte el kit y, como mucho, un aviso por cada libro nuevo. <a href="privacidad.html">Privacidad</a></p>
@@ -354,7 +346,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 </script>
-<script src="../kit/kit-form.js?v=2"></script>
+<script src="../kit/kit-form.js?v=3"></script>
 <script>document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 <script>
 (function(){function go(){var h=location.hash;if(!h||h.length<2)return;var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'auto',block:'start'});}
