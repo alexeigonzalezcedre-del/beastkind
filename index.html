@@ -10,6 +10,7 @@
 <meta property="og:image" content="https://beastkind.com/hero.jpg">
 <meta property="og:url" content="https://beastkind.com/">
 <meta name="theme-color" content="#0f3b3a">
+<link rel="canonical" href="https://beastkind.com/">
 <link rel="icon" href="favicon.png">
 <link rel="alternate" hreflang="en" href="https://beastkind.com/">
 <link rel="alternate" hreflang="es" href="https://beastkind.com/es/">
@@ -102,6 +103,7 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .book a.buy:hover{color:var(--gold2);border-color:var(--gold2)}
 .book a.kindle{display:block;margin-top:8px;margin-bottom:2px;font-size:.9rem;font-weight:700;color:inherit;opacity:.85;text-decoration:none}
 .book a.kindle:hover{opacity:1;color:var(--gold)}
+.book a.more{display:inline-block;margin-top:8px;font-weight:800;font-size:.95rem;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
 .tag{display:inline-block;background:var(--gold);color:#2a1b00;font-weight:800;font-size:.8rem;padding:4px 14px;border-radius:999px;letter-spacing:.05em}
 .book h3{margin:10px 0 4px;font-size:1.15rem}
 .book p{margin:0;font-size:.95rem}
@@ -146,6 +148,80 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </style>
 <link rel="stylesheet" href="kit/kit.css">
   <script data-goatcounter="https://beastkind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://beastkind.com/#website",
+   "name": "Beastkind",
+   "url": "https://beastkind.com/",
+   "publisher": {
+    "@id": "https://beastkind.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://beastkind.com/#organization",
+   "name": "Beastkind",
+   "url": "https://beastkind.com/",
+   "logo": "https://beastkind.com/logo-gold.png",
+   "email": "contact@beastkind.com",
+   "founder": {
+    "@id": "https://beastkind.com/#author"
+   },
+   "sameAs": [
+    "https://www.instagram.com/beastkindbooks/",
+    "https://www.facebook.com/1538969855960662",
+    "https://www.tiktok.com/@beastkind.books"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://beastkind.com/#author",
+   "name": "Alexei Cedre",
+   "url": "https://beastkind.com/#author",
+   "image": "https://beastkind.com/author.jpg",
+   "sameAs": [
+    "https://www.amazon.com/stores/author/B0HWG8YMHD"
+   ]
+  },
+  {
+   "@type": "BookSeries",
+   "@id": "https://beastkind.com/#series",
+   "name": "Beastkind",
+   "url": "https://beastkind.com/",
+   "author": {
+    "@id": "https://beastkind.com/#author"
+   },
+   "hasPart": [
+    {
+     "@type": "Book",
+     "@id": "https://beastkind.com/books/spike-and-the-missing-socks/#book",
+     "name": "Spike and the Missing Socks",
+     "url": "https://beastkind.com/books/spike-and-the-missing-socks/",
+     "position": 1
+    },
+    {
+     "@type": "Book",
+     "@id": "https://beastkind.com/books/pip-and-the-mystery-under-the-bed/#book",
+     "name": "Pip and the Mystery Under the Bed",
+     "url": "https://beastkind.com/books/pip-and-the-mystery-under-the-bed/",
+     "position": 2
+    },
+    {
+     "@type": "Book",
+     "@id": "https://beastkind.com/books/brum-and-the-thousand-sneezes/#book",
+     "name": "Brum and the Thousand Sneezes",
+     "url": "https://beastkind.com/books/brum-and-the-thousand-sneezes/",
+     "position": 3
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -193,9 +269,9 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>The Beastkind Books</h2>
     <p class="sub">A magical collection of illustrated stories for kids ages 3–8 and their families. Every book is a new adventure. And there are always more Beasts to discover.</p>
     <div class="books">
-      <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HVWN4C17" target="_blank" rel="noopener" data-hint="Buy on Amazon" aria-label="Buy on Amazon"><img loading="lazy" decoding="async" src="spike-cover.jpg?v=4" alt="Book cover: Spike and the Missing Socks"></a><span class="tag">BOOK 1 · AVAILABLE NOW</span><a class="kindle" href="https://www.amazon.com/dp/B0HW2T174B" target="_blank" rel="noopener">📱 Also on Kindle →</a><h3>Spike and the Missing Socks</h3><p>Where do all the lost socks go? Luna and Alex follow the tiny footprints…</p></div>
-      <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HVYL1DX3" target="_blank" rel="noopener" data-hint="Buy on Amazon" aria-label="Buy on Amazon"><img loading="lazy" decoding="async" src="pip-cover.jpg?v=4" alt="Book cover: Pip and the Mystery Under the Bed"></a><span class="tag">BOOK 2 · AVAILABLE NOW</span><a class="kindle" href="https://www.amazon.com/dp/B0HW2KJN68" target="_blank" rel="noopener">📱 Also on Kindle →</a><h3>Pip and the Mystery Under the Bed</h3><p>Something is hiding under Luna's bed — and it's even more scared than she is.</p></div>
-      <div class="book fade"><img loading="lazy" decoding="async" src="brum-cover.jpg?v=5" alt="Book cover: Brum and the Thousand Sneezes"><span class="tag">BOOK 3 · JANUARY 1</span><a class="kindle" href="#join">🔔 Tell me when it's out →</a><h3>Brum and the Thousand Sneezes</h3><p>A funny story that teaches you that when you feel scared, breathing slowly and calmly helps a lot.</p></div>
+      <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HVWN4C17" target="_blank" rel="noopener" data-hint="Buy on Amazon" aria-label="Buy on Amazon"><img loading="lazy" decoding="async" src="spike-cover.jpg?v=4" alt="Book cover: Spike and the Missing Socks"></a><span class="tag">BOOK 1 · AVAILABLE NOW</span><a class="kindle" href="https://www.amazon.com/dp/B0HW2T174B" target="_blank" rel="noopener">📱 Also on Kindle →</a><h3>Spike and the Missing Socks</h3><p>Where do all the lost socks go? Luna and Alex follow the tiny footprints…</p><a href="/books/spike-and-the-missing-socks/" class="more" aria-label="More about this book: Spike and the Missing Socks">More about this book →</a></div>
+      <div class="book fade"><a class="amz" href="https://www.amazon.com/dp/B0HVYL1DX3" target="_blank" rel="noopener" data-hint="Buy on Amazon" aria-label="Buy on Amazon"><img loading="lazy" decoding="async" src="pip-cover.jpg?v=4" alt="Book cover: Pip and the Mystery Under the Bed"></a><span class="tag">BOOK 2 · AVAILABLE NOW</span><a class="kindle" href="https://www.amazon.com/dp/B0HW2KJN68" target="_blank" rel="noopener">📱 Also on Kindle →</a><h3>Pip and the Mystery Under the Bed</h3><p>Something is hiding under Luna's bed — and it's even more scared than she is.</p><a href="/books/pip-and-the-mystery-under-the-bed/" class="more" aria-label="More about this book: Pip and the Mystery Under the Bed">More about this book →</a></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="brum-cover.jpg?v=5" alt="Book cover: Brum and the Thousand Sneezes"><span class="tag">BOOK 3 · JANUARY 1</span><a class="kindle" href="#join">🔔 Tell me when it's out →</a><h3>Brum and the Thousand Sneezes</h3><p>A funny story that teaches you that when you feel scared, breathing slowly and calmly helps a lot.</p><a href="/books/brum-and-the-thousand-sneezes/" class="more" aria-label="More about this book: Brum and the Thousand Sneezes">More about this book →</a></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="book4.jpg?v=5" alt="Book 4: a mystery — coming soon"><span class="tag">BOOK 4 · COMING SOON</span><h3>A New Beast Is Coming…</h3><p>Who will Alex and Luna meet next? Stay tuned!</p></div>
     </div>
   </div>
