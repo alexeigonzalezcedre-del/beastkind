@@ -6,11 +6,13 @@
   var L = {
     en: { pick: 'Year of birth', send: 'Sending…',
       ok: '🎉 Done! Check your inbox: your Detective Kit is on its way.',
+      okBrum: '🎉 Almost there! Open our email and tap the button to confirm. You get your Detective Kit now, and a note when Brum is out.',
       kid: 'This form is for grown-ups. Ask a parent or teacher to get the kit for you!',
       err: 'Oops, something went wrong. Please try again or email contact@beastkind.com.',
       need: 'Choose your year of birth and tick the box.' },
     es: { pick: 'Año de nacimiento', send: 'Enviando…',
       ok: '🎉 ¡Listo! Revisa tu correo: ahí está tu Kit de Detective.',
+      okBrum: '🎉 ¡Casi listo! Abre nuestro correo y toca el botón para confirmar. Te llevas ya tu Kit de Detective y te avisamos cuando salga Brum.',
       kid: 'Este formulario es para adultos. ¡Pide a tu papá, tu mamá o tu maestra que lo pidan por ti!',
       err: 'Ups, algo falló. Inténtalo de nuevo o escríbenos a contact@beastkind.com.',
       need: 'Elige tu año de nacimiento y marca la casilla.' },
@@ -56,7 +58,7 @@
     var d = new FormData(); d.append('email_address', f.email.value); d.append('fields[language]', box.dataset.lang);
     fetch('https://app.kit.com/forms/' + box.dataset.formId + '/subscriptions', { method: 'POST', body: d, headers: { Accept: 'application/json' } })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (j) { if (j.status === 'failed') throw 0; m.textContent = t.ok; if (t.file) { var k = document.createElement('a'); k.href = '../kit/' + t.file; k.target = '_blank'; k.rel = 'noopener'; k.textContent = ' ' + t.dl; k.style.fontWeight = '800'; m.appendChild(k); } f.reset(); })
+      .then(function (j) { if (j.status === 'failed') throw 0; m.textContent = (location.hash === '#brum' && t.okBrum) || t.ok; if (t.file) { var k = document.createElement('a'); k.href = '../kit/' + t.file; k.target = '_blank'; k.rel = 'noopener'; k.textContent = ' ' + t.dl; k.style.fontWeight = '800'; m.appendChild(k); } f.reset(); })
       .catch(function () { m.textContent = t.err; });
   });
 })();

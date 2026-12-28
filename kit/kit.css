@@ -2,3 +2,10 @@
 #kitbox .adult{flex:1 1 100%;display:flex;gap:8px;justify-content:center;align-items:center;font-weight:700;font-size:.95rem}
 #kitbox .adult input{width:20px;height:20px;accent-color:#f2b632}
 #kitbox .kitmsg{margin-top:16px;font-weight:700;min-height:1.5em}
+/* Visitors who come from the Brum links (#brum) see the "tell me when it's out" text */
+#brum{display:block;scroll-margin-top:90px}
+.for-brum{display:none}
+#brum:target~#kitbox .for-kit{display:none}
+#brum:target~#kitbox div.for-brum{display:block}
+#brum:target~#kitbox span.for-brum{display:inline}
+.for-brum img{margin:0 auto 16px;border-radius:6px 12px 12px 6px;box-shadow:0 10px 20px rgba(0,0,0,.3)}
