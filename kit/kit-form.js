@@ -42,6 +42,9 @@
   };
   var t = L[box.dataset.lang] || L.en;
   var f = box.querySelector('form'), m = box.querySelector('.kitmsg'), sel = f.querySelector('select');
+  function ev(n) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'kit-' + n + '-' + (box.dataset.lang || 'en'), title: 'Kit ' + n, event: true }); } catch (e) {} }
+  var started = false;
+  f.addEventListener('focusin', function () { if (!started) { started = true; ev('start'); } });
   var y = new Date().getFullYear();
   sel.innerHTML = '<option value="">' + t.pick + '</option>';
   for (var i = y; i >= y - 100; i--) sel.innerHTML += '<option>' + i + '</option>';
@@ -50,13 +53,13 @@
   f.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var yr = parseInt(sel.value, 10);
-    if (!yr || !f.adult.checked) { m.textContent = t.need; return; }
-    if (y - yr < 18) { try { localStorage.setItem('bk_kid', '1'); } catch (e) {} block(); return; }
+    if (!yr || !f.adult.checked) { m.textContent = t.need; ev('incomplete'); return; }
+    if (y - yr < 18) { try { localStorage.setItem('bk_kid', '1'); } catch (e) {} ev('under18'); block(); return; }
     m.textContent = t.send;
     var d = new FormData(); d.append('email_address', f.email.value); d.append('fields[language]', box.dataset.lang);
     fetch('https://app.kit.com/forms/' + box.dataset.formId + '/subscriptions', { method: 'POST', body: d, headers: { Accept: 'application/json' } })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (j) { if (j.status === 'failed') throw 0; m.textContent = t.ok; if (t.file) { var k = document.createElement('a'); k.href = '../kit/' + t.file; k.target = '_blank'; k.rel = 'noopener'; k.textContent = ' ' + t.dl; k.style.fontWeight = '800'; m.appendChild(k); } f.reset(); })
-      .catch(function () { m.textContent = t.err; });
+      .then(function (j) { if (j.status === 'failed') throw 0; m.textContent = t.ok; ev('ok'); if (t.file) { var k = document.createElement('a'); k.href = '../kit/' + t.file; k.target = '_blank'; k.rel = 'noopener'; k.textContent = ' ' + t.dl; k.style.fontWeight = '800'; m.appendChild(k); } f.reset(); })
+      .catch(function () { m.textContent = t.err; ev('error'); });
   });
 })();
