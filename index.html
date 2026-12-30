@@ -145,6 +145,9 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 .fade{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
 .fade.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+.peek{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px auto 24px;max-width:960px}
+.peek img{width:100%;border-radius:10px;box-shadow:0 12px 26px rgba(0,0,0,.3)}
+@media(max-width:700px){.peek{grid-template-columns:1fr;max-width:360px}}
 </style>
 <link rel="stylesheet" href="kit/kit.css?v=3">
   <script data-goatcounter="https://beastkind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -246,13 +249,16 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
   </div>
 </div>
 
-<section class="parch xmas" id="free">
+<section class="parch" id="peek">
   <div class="wrap fade" style="text-align:center">
-    <h2>🎁 Free on Kindle until December 29</h2>
-    <p class="sub">Got a new Kindle or tablet? Spike and Pip are free to download on Amazon from December 25 to 29. Read them tonight with your little one.</p>
-    <a class="btn" href="https://www.amazon.com/dp/B0HW2T174B" target="_blank" rel="noopener">🧦 Get Spike free</a>
-    <a class="btn" href="https://www.amazon.com/dp/B0HW2KJN68" target="_blank" rel="noopener">🛏️ Get Pip free</a>
-    <p class="note" style="margin-top:14px">Free Kindle app works on any phone or tablet.</p>
+    <h2>Take a peek inside</h2>
+    <p class="sub">Three pages from <em>Spike and the Missing Socks</em>. Where do all the lost socks go? Luna and Alex follow the tiny footprints…</p>
+    <div class="peek">
+      <img loading="lazy" decoding="async" src="books/img/spike-1.jpg" alt="Inside page from Spike and the Missing Socks">
+      <img loading="lazy" decoding="async" src="books/img/spike-2.jpg" alt="Inside page from Spike and the Missing Socks">
+      <img loading="lazy" decoding="async" src="books/img/spike-3.jpg" alt="Inside page from Spike and the Missing Socks">
+    </div>
+    <a class="btn" href="books/spike-and-the-missing-socks/">More about this book</a>
   </div>
 </section>
 
