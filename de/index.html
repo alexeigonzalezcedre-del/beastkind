@@ -90,6 +90,7 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .book{text-align:center}
 .book img{border-radius:6px 12px 12px 6px;box-shadow:0 14px 28px rgba(0,0,0,.35);transition:transform .2s;margin:0 auto 14px}
 .book:hover img{transform:translateY(-6px) rotate(-1deg)}
+.book a.more{display:inline-block;margin-top:8px;font-weight:800;font-size:.95rem;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
 .tag{display:inline-block;background:var(--gold);color:#2a1b00;font-weight:800;font-size:.8rem;padding:4px 14px;border-radius:999px;letter-spacing:.05em}
 .book a.amz{position:relative;display:block;cursor:pointer;text-decoration:none}
 .book a.amz:after{content:attr(data-hint);position:absolute;left:50%;bottom:30px;transform:translateX(-50%);background:var(--gold);color:#2a1b00;font-weight:800;font-size:.85rem;padding:6px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 14px rgba(0,0,0,.35);opacity:0;transition:opacity .2s;pointer-events:none}
@@ -116,6 +117,13 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .card .body{padding:18px 20px 22px}
 .card h3{font-family:Cinzel,serif;color:var(--gold2);margin:0 0 6px;font-size:1.4rem}
 .card p{margin:0;font-size:.98rem;color:#e8efe9}
+.card.go{position:relative;transition:opacity .7s,transform .25s,border-color .2s,box-shadow .2s}
+.card.go a.ficha{display:inline-block;margin-top:14px;color:var(--gold2);font-weight:800;text-decoration:none;border-bottom:2px solid var(--gold)}
+.card.go a.ficha:after{content:"";position:absolute;inset:0;border-radius:20px}
+.card.go a.ficha:focus-visible{outline:none}
+.card.go:hover,.card.go:focus-within{border-color:var(--gold2);box-shadow:0 0 0 2px var(--gold),0 16px 36px rgba(0,0,0,.45)}
+.card.go.in:hover{transform:translateY(-6px)}
+@media(prefers-reduced-motion:reduce){.card.go.in:hover{transform:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
 @media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,170px));justify-content:center;gap:16px}
@@ -147,6 +155,73 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </style>
 <link rel="stylesheet" href="../kit/kit.css">
   <script data-goatcounter="https://beastkind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://beastkind.com/#website",
+   "name": "Beastkind",
+   "url": "https://beastkind.com/",
+   "publisher": {
+    "@id": "https://beastkind.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://beastkind.com/#organization",
+   "name": "Beastkind",
+   "url": "https://beastkind.com/",
+   "logo": "https://beastkind.com/logo-gold.png",
+   "email": "contact@beastkind.com",
+   "founder": {
+    "@id": "https://beastkind.com/#author"
+   },
+   "sameAs": [
+    "https://www.instagram.com/beastkindbooks/",
+    "https://www.facebook.com/1538969855960662",
+    "https://www.tiktok.com/@beastkind.books"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://beastkind.com/#author",
+   "name": "Alexei Cedre",
+   "url": "https://beastkind.com/#author",
+   "image": "https://beastkind.com/author.jpg",
+   "sameAs": [
+    "https://www.amazon.com/stores/author/B0HWG8YMHD"
+   ]
+  },
+  {
+   "@type": "BookSeries",
+   "@id": "https://beastkind.com/#series",
+   "name": "Beastkind",
+   "url": "https://beastkind.com/de/",
+   "author": {
+    "@id": "https://beastkind.com/#author"
+   },
+   "hasPart": [
+    {
+     "@type": "Book",
+     "@id": "https://beastkind.com/de/buecher/spike-und-die-verschwundenen-socken/#book",
+     "name": "Spike und die verschwundenen Socken",
+     "url": "https://beastkind.com/de/buecher/spike-und-die-verschwundenen-socken/",
+     "position": 1
+    },
+    {
+     "@type": "Book",
+     "@id": "https://beastkind.com/de/buecher/pip-und-das-geheimnis-unter-dem-bett/#book",
+     "name": "Pip und das Geheimnis unter dem Bett",
+     "url": "https://beastkind.com/de/buecher/pip-und-das-geheimnis-unter-dem-bett/",
+     "position": 2
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -185,8 +260,8 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>Die Beastkind-Bücher</h2>
     <p class="sub">Eine zauberhafte Sammlung illustrierter Geschichten für Kinder von 3 bis 8 Jahren und ihre Familien. Jedes Buch ein neues Abenteuer. Und es gibt immer noch mehr Beasts zu entdecken.</p>
     <div class="books">
-      <div class="book fade"><a class="amz" href="https://www.amazon.de/dp/B0HX3HJZKW" target="_blank" rel="noopener" data-hint="Bei Amazon kaufen" aria-label="Bei Amazon kaufen"><img loading="lazy" decoding="async" src="../spike-cover-de.jpg?v=1" alt="Cover: Spike und die verschwundenen Socken"></a><span class="tag">BUCH 1 · JETZT ERHÄLTLICH</span><h3>Spike und die verschwundenen Socken</h3><p>Wohin verschwinden all die Socken? Luna und Alex folgen den winzigen Fußspuren …</p></div>
-      <div class="book fade"><a class="amz" href="https://www.amazon.de/dp/B0HX1G15K8" target="_blank" rel="noopener" data-hint="Bei Amazon kaufen" aria-label="Bei Amazon kaufen"><img loading="lazy" decoding="async" src="../pip-cover-de.jpg?v=1" alt="Cover: Pip und das Geheimnis unter dem Bett"></a><span class="tag">BUCH 2 · JETZT ERHÄLTLICH</span><h3>Pip und das Geheimnis unter dem Bett</h3><p>Unter Lunas Bett versteckt sich etwas … und es hat noch mehr Angst als sie.</p></div>
+      <div class="book fade"><a class="amz" href="https://www.amazon.de/dp/B0HX3HJZKW" target="_blank" rel="noopener" data-hint="Bei Amazon kaufen" aria-label="Bei Amazon kaufen"><img loading="lazy" decoding="async" src="../spike-cover-de.jpg?v=1" alt="Cover: Spike und die verschwundenen Socken"></a><span class="tag">BUCH 1 · JETZT ERHÄLTLICH</span><h3>Spike und die verschwundenen Socken</h3><p>Wohin verschwinden all die Socken? Luna und Alex folgen den winzigen Fußspuren …</p><a href="/de/buecher/spike-und-die-verschwundenen-socken/" class="more" aria-label="Mehr über dieses Buch: Spike und die verschwundenen Socken">Mehr über dieses Buch →</a></div>
+      <div class="book fade"><a class="amz" href="https://www.amazon.de/dp/B0HX1G15K8" target="_blank" rel="noopener" data-hint="Bei Amazon kaufen" aria-label="Bei Amazon kaufen"><img loading="lazy" decoding="async" src="../pip-cover-de.jpg?v=1" alt="Cover: Pip und das Geheimnis unter dem Bett"></a><span class="tag">BUCH 2 · JETZT ERHÄLTLICH</span><h3>Pip und das Geheimnis unter dem Bett</h3><p>Unter Lunas Bett versteckt sich etwas … und es hat noch mehr Angst als sie.</p><a href="/de/buecher/pip-und-das-geheimnis-unter-dem-bett/" class="more" aria-label="Mehr über dieses Buch: Pip und das Geheimnis unter dem Bett">Mehr über dieses Buch →</a></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-de.jpg?v=1" alt="Cover: Brum und die tausend Nieser"><span class="tag">BUCH 3 · DEMNÄCHST</span><h3>Brum und die tausend Nieser</h3><p>Eine lustige Geschichte, die zeigt: Wenn du Angst hast, hilft es sehr, langsam und ruhig zu atmen.</p></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../book4-de.jpg?v=1" alt="Buch 4: ein Geheimnis — demnächst"><span class="tag">BUCH 4 · DEMNÄCHST</span><h3>Ein neues Beast kommt …</h3><p>Wen lernen Alex und Luna als Nächstes kennen? Bleib gespannt!</p></div>
     </div>
@@ -213,8 +288,8 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>Das sind die Beasts</h2>
     <p class="sub">Sie waren schon immer da. Man muss nur wissen, wo man hinschaut.</p>
     <div class="cards">
-      <div class="card fade"><img loading="lazy" decoding="async" src="../spike-card.jpg?v=4" alt="Spike, ein kleines stacheliges Beast mit einer gestreiften Socke"><div class="body"><h3>Spike</h3><p>Ein kleines, schüchternes Stachel-Beast, das verlorene Socken sammelt. In Spikes Stacheln bleiben Socken hängen … vielleicht verschwinden sie deshalb.</p></div></div>
-      <div class="card fade"><img loading="lazy" decoding="async" src="../pip-card.jpg?v=4" alt="Pip, ein kleines schwarzes, flauschiges Beast mit riesigen bernsteinfarbenen Augen"><div class="body"><h3>Pip</h3><p>Klein, schwarz und flauschig, mit riesigen bernsteinfarbenen Augen. Pip fühlt sich im Schatten am sichersten, vor allem unter Kinderbetten … und hat noch mehr Angst vor dir als du vor Pip.</p></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="../spike-card.jpg?v=4" alt="Spike, ein kleines stacheliges Beast mit einer gestreiften Socke"><div class="body"><h3>Spike</h3><p>Ein kleines, schüchternes Stachel-Beast, das verlorene Socken sammelt. In Spikes Stacheln bleiben Socken hängen … vielleicht verschwinden sie deshalb.</p><a class="ficha" href="/de/buecher/spike-und-die-verschwundenen-socken/">Mehr über Spike →</a></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="../pip-card.jpg?v=4" alt="Pip, ein kleines schwarzes, flauschiges Beast mit riesigen bernsteinfarbenen Augen"><div class="body"><h3>Pip</h3><p>Klein, schwarz und flauschig, mit riesigen bernsteinfarbenen Augen. Pip fühlt sich im Schatten am sichersten, vor allem unter Kinderbetten … und hat noch mehr Angst vor dir als du vor Pip.</p><a class="ficha" href="/de/buecher/pip-und-das-geheimnis-unter-dem-bett/">Mehr über Pip →</a></div></div>
       <div class="card fade"><img loading="lazy" decoding="async" src="../brum-card.jpg?v=5" alt="Brum, ein großes, zotteliges, rotbraunes Beast voller Wildblumen, mit gebogenen Hörnern"><div class="body"><h3>Brum</h3><p>Groß, zottelig und voller Wildblumen. Brum sieht furchterregend aus, ist aber das ängstlichste Beast von allen. Wenn Brum nervös wird, fliegt goldener Pollen … und alle in der Nähe fangen an zu niesen!</p></div></div>
       <div class="card fade"><img loading="lazy" decoding="async" src="../mystery-card.jpg" alt="Ein geheimnisvolles Beast — demnächst"><div class="body"><h3>???</h3><p>Ein neues Beast ist unterwegs. Wer das wohl ist? Halte die Augen offen … und hör genau hin.</p></div></div>
     </div>
