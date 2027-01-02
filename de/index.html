@@ -11,6 +11,7 @@
 <meta property="og:url" content="https://beastkind.com/de/">
 <meta property="og:locale" content="de_DE">
 <meta name="theme-color" content="#0f3b3a">
+<link rel="canonical" href="https://beastkind.com/de/">
 <link rel="icon" href="../favicon.png">
 <link rel="alternate" hreflang="en" href="https://beastkind.com/">
 <link rel="alternate" hreflang="es" href="https://beastkind.com/es/">
@@ -67,7 +68,8 @@ svg.ig .dot{fill:#fdf6e3;stroke:none}
 
 /* hero */
 .hero{position:relative;background:#1d3b2c}
-.hero img{width:100%;height:min(78vh,720px);object-fit:cover;object-position:center 40%}
+.hero img{width:100%;height:min(78vh,900px);object-fit:cover;object-position:center 40%}
+.hero h1{flex-basis:100%;margin:2px 0 4px;font-family:Cinzel,serif;font-weight:700;font-size:clamp(1.05rem,2.4vw,1.6rem);line-height:1.35;text-align:center;color:var(--gold2);text-wrap:balance}
 .hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;background:var(--teal);padding:16px 12px}
 @media(max-width:600px){.hero img{height:300px}.hero-cta{position:static;background:var(--teal);padding:16px}}
 /* sections */
@@ -162,8 +164,9 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </header>
 
 <div class="hero" id="top">
-  <img src="../hero-de.jpg?v=7" alt="Ein leuchtender Zauberwald mit freundlichen Beasts — BEASTKIND, Sie waren schon immer da.">
+  <img src="../hero-de.jpg?v=8" alt="Ein leuchtender Zauberwald mit freundlichen Beasts — BEASTKIND, Sie waren schon immer da.">
   <div class="hero-cta">
+    <h1>Beastkind: Bilderbücher für Kinder von 3 bis 8 Jahren</h1>
     <a class="btn" href="#books">📖 Zu den Büchern</a>
     <a class="btn ghost" href="#join">🔍 Gratis Detektiv-Set</a>
   </div>
@@ -184,7 +187,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <div class="books">
       <div class="book fade"><a class="amz" href="https://www.amazon.de/dp/B0HX3HJZKW" target="_blank" rel="noopener" data-hint="Bei Amazon kaufen" aria-label="Bei Amazon kaufen"><img loading="lazy" decoding="async" src="../spike-cover-de.jpg?v=1" alt="Cover: Spike und die verschwundenen Socken"></a><span class="tag">BUCH 1 · JETZT ERHÄLTLICH</span><h3>Spike und die verschwundenen Socken</h3><p>Wohin verschwinden all die Socken? Luna und Alex folgen den winzigen Fußspuren …</p></div>
       <div class="book fade"><a class="amz" href="https://www.amazon.de/dp/B0HX1G15K8" target="_blank" rel="noopener" data-hint="Bei Amazon kaufen" aria-label="Bei Amazon kaufen"><img loading="lazy" decoding="async" src="../pip-cover-de.jpg?v=1" alt="Cover: Pip und das Geheimnis unter dem Bett"></a><span class="tag">BUCH 2 · JETZT ERHÄLTLICH</span><h3>Pip und das Geheimnis unter dem Bett</h3><p>Unter Lunas Bett versteckt sich etwas … und es hat noch mehr Angst als sie.</p></div>
-      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-de.jpg?v=1" alt="Cover: Brum und die tausend Nieser"><span class="tag">BUCH 3 · DEMNÄCHST</span><a class="kindle" href="#join">🔔 Sag mir Bescheid →</a><h3>Brum und die tausend Nieser</h3><p>Eine lustige Geschichte, die zeigt: Wenn du Angst hast, hilft es sehr, langsam und ruhig zu atmen.</p></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-de.jpg?v=1" alt="Cover: Brum und die tausend Nieser"><span class="tag">BUCH 3 · DEMNÄCHST</span><h3>Brum und die tausend Nieser</h3><p>Eine lustige Geschichte, die zeigt: Wenn du Angst hast, hilft es sehr, langsam und ruhig zu atmen.</p></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../book4-de.jpg?v=1" alt="Buch 4: ein Geheimnis — demnächst"><span class="tag">BUCH 4 · DEMNÄCHST</span><h3>Ein neues Beast kommt …</h3><p>Wen lernen Alex und Luna als Nächstes kennen? Bleib gespannt!</p></div>
     </div>
   </div>
@@ -258,7 +261,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 </script>
-<script src="../kit/kit-form.js"></script>
+<script src="../kit/kit-form.js?v=4"></script>
 <script>document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 <script>
 (function(){function go(){var h=location.hash;if(!h||h.length<2)return;var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'auto',block:'start'});}

@@ -11,6 +11,7 @@
 <meta property="og:url" content="https://beastkind.com/fr/">
 <meta property="og:locale" content="fr_FR">
 <meta name="theme-color" content="#0f3b3a">
+<link rel="canonical" href="https://beastkind.com/fr/">
 <link rel="icon" href="../favicon.png">
 <link rel="alternate" hreflang="en" href="https://beastkind.com/">
 <link rel="alternate" hreflang="es" href="https://beastkind.com/es/">
@@ -67,7 +68,8 @@ svg.ig .dot{fill:#fdf6e3;stroke:none}
 
 /* hero */
 .hero{position:relative;background:#1d3b2c}
-.hero img{width:100%;height:min(78vh,720px);object-fit:cover;object-position:center 40%}
+.hero img{width:100%;height:min(78vh,900px);object-fit:cover;object-position:center 40%}
+.hero h1{flex-basis:100%;margin:2px 0 4px;font-family:Cinzel,serif;font-weight:700;font-size:clamp(1.05rem,2.4vw,1.6rem);line-height:1.35;text-align:center;color:var(--gold2);text-wrap:balance}
 .hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;background:var(--teal);padding:16px 12px}
 @media(max-width:600px){.hero img{height:300px}.hero-cta{position:static;background:var(--teal);padding:16px}}
 /* sections */
@@ -162,8 +164,9 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 </header>
 
 <div class="hero" id="top">
-  <img src="../hero-fr.jpg?v=7" alt="Une forêt magique et lumineuse avec des Beasts sympathiques — BEASTKIND, Elles ont toujours été là.">
+  <img src="../hero-fr.jpg?v=8" alt="Une forêt magique et lumineuse avec des Beasts sympathiques — BEASTKIND, Elles ont toujours été là.">
   <div class="hero-cta">
+    <h1>Beastkind : albums illustrés pour les enfants de 3 à 8 ans</h1>
     <a class="btn" href="#books">📖 Voir les livres</a>
     <a class="btn ghost" href="#join">🔍 Kit de détective gratuit</a>
   </div>
@@ -184,7 +187,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <div class="books">
       <div class="book fade"><img loading="lazy" decoding="async" src="../spike-cover-fr.jpg?v=1" alt="Couverture : Spike et les chaussettes disparues"><span class="tag">LIVRE 1 · BIENTÔT</span><h3>Spike et les chaussettes disparues</h3><p>Où vont toutes les chaussettes perdues ? Luna et Alex suivent les petites empreintes…</p></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../pip-cover-fr.jpg?v=1" alt="Couverture : Pip et le mystère sous le lit"><span class="tag">LIVRE 2 · BIENTÔT</span><h3>Pip et le mystère sous le lit</h3><p>Quelque chose se cache sous le lit de Luna… et cette chose a encore plus peur qu’elle.</p></div>
-      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-fr.jpg?v=1" alt="Couverture : Brum et les mille éternuements"><span class="tag">LIVRE 3 · BIENTÔT</span><a class="kindle" href="#join">🔔 Prévenez-moi à sa sortie →</a><h3>Brum et les mille éternuements</h3><p>Une histoire drôle qui t’apprend que, quand tu as peur, respirer lentement et calmement aide beaucoup.</p></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-fr.jpg?v=1" alt="Couverture : Brum et les mille éternuements"><span class="tag">LIVRE 3 · BIENTÔT</span><h3>Brum et les mille éternuements</h3><p>Une histoire drôle qui t’apprend que, quand tu as peur, respirer lentement et calmement aide beaucoup.</p></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../book4-fr.jpg?v=1" alt="Livre 4 : un mystère — bientôt"><span class="tag">LIVRE 4 · BIENTÔT</span><h3>Une nouvelle Beast arrive…</h3><p>Qui Alex et Luna vont-ils rencontrer ? À suivre !</p></div>
     </div>
   </div>
@@ -258,7 +261,7 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 </script>
-<script src="../kit/kit-form.js"></script>
+<script src="../kit/kit-form.js?v=4"></script>
 <script>document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 <script>
 (function(){function go(){var h=location.hash;if(!h||h.length<2)return;var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'auto',block:'start'});}

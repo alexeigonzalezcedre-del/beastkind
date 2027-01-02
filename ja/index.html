@@ -11,6 +11,7 @@
 <meta property="og:url" content="https://beastkind.com/ja/">
 <meta property="og:locale" content="ja_JP">
 <meta name="theme-color" content="#0f3b3a">
+<link rel="canonical" href="https://beastkind.com/ja/">
 <link rel="icon" href="../favicon.png">
 <link rel="alternate" hreflang="en" href="https://beastkind.com/">
 <link rel="alternate" hreflang="es" href="https://beastkind.com/es/">
@@ -67,7 +68,8 @@ svg.ig .dot{fill:#fdf6e3;stroke:none}
 
 /* hero */
 .hero{position:relative;background:#1d3b2c}
-.hero img{width:100%;height:min(78vh,720px);object-fit:cover;object-position:center 40%}
+.hero img{width:100%;height:min(78vh,900px);object-fit:cover;object-position:center 40%}
+.hero h1{flex-basis:100%;margin:2px 0 4px;font-family:Cinzel,serif;font-weight:700;font-size:clamp(1.05rem,2.4vw,1.6rem);line-height:1.35;text-align:center;color:var(--gold2);text-wrap:balance}
 .hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;background:var(--teal);padding:16px 12px}
 @media(max-width:600px){.hero img{height:300px}.hero-cta{position:static;background:var(--teal);padding:16px}}
 /* sections */
@@ -163,8 +165,9 @@ html[lang=ja] .idea p.big,html[lang=ja] footer .tagline{font-style:normal}
 </header>
 
 <div class="hero" id="top">
-  <img src="../hero-ja.jpg?v=7" alt="やさしいビーストたちがいる、光る魔法の森 — BEASTKIND ずっと ここに いたんだよ。">
+  <img src="../hero-ja.jpg?v=8" alt="やさしいビーストたちがいる、光る魔法の森 — BEASTKIND ずっと ここに いたんだよ。">
   <div class="hero-cta">
+    <h1 style="word-break:keep-all">Beastkind：<wbr>3〜8歳の<wbr>子どものための絵本</h1>
     <a class="btn" href="#books">📖 絵本を見る</a>
     <a class="btn ghost" href="#join">🔍 無料たんていキット</a>
   </div>
@@ -185,7 +188,7 @@ html[lang=ja] .idea p.big,html[lang=ja] footer .tagline{font-style:normal}
     <div class="books">
       <div class="book fade"><img loading="lazy" decoding="async" src="../spike-cover-ja.jpg?v=1" alt="表紙：スパイクと きえた くつした"><span class="tag">だい1かん · もうすぐ</span><h3>スパイクと きえた くつした</h3><p>なくなった靴下は、どこへ行くの？ ルナとアレックスは、小さな足あとをたどります……</p></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../pip-cover-ja.jpg?v=1" alt="表紙：ピップと ベッドのしたの なぞ"><span class="tag">だい2かん · もうすぐ</span><h3>ピップと ベッドのしたの なぞ</h3><p>ルナのベッドの下に、なにかがかくれている……しかも、ルナよりもっとこわがっている。</p></div>
-      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-ja.jpg?v=1" alt="表紙：ブルムと せんかいの くしゃみ"><span class="tag">だい3かん · もうすぐ</span><a class="kindle" href="#join">🔔 でたら おしらせ →</a><h3>ブルムと せんかいの くしゃみ</h3><p>こわい ときは、ゆっくり おちついて いきを すると いいよ。そんな ことを おしえてくれる、たのしい おはなし。</p></div>
+      <div class="book fade"><img loading="lazy" decoding="async" src="../brum-cover-ja.jpg?v=1" alt="表紙：ブルムと せんかいの くしゃみ"><span class="tag">だい3かん · もうすぐ</span><h3>ブルムと せんかいの くしゃみ</h3><p>こわい ときは、ゆっくり おちついて いきを すると いいよ。そんな ことを おしえてくれる、たのしい おはなし。</p></div>
       <div class="book fade"><img loading="lazy" decoding="async" src="../book4-ja.jpg?v=1" alt="だい4かん：なぞ — もうすぐ"><span class="tag">だい4かん · もうすぐ</span><h3>あたらしいビーストがやってくる……</h3><p>アレックスとルナが、つぎに出会うのはだれ？ おたのしみに！</p></div>
     </div>
   </div>
@@ -259,7 +262,7 @@ html[lang=ja] .idea p.big,html[lang=ja] footer .tagline{font-style:normal}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.fade').forEach(el=>io.observe(el));
 </script>
-<script src="../kit/kit-form.js"></script>
+<script src="../kit/kit-form.js?v=4"></script>
 <script>document.addEventListener('click',e=>{document.querySelectorAll('details.lang[open]').forEach(d=>{if(!d.contains(e.target))d.removeAttribute('open')})});</script>
 <script>
 (function(){function go(){var h=location.hash;if(!h||h.length<2)return;var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView({behavior:'auto',block:'start'});}
