@@ -118,6 +118,13 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .card .body{padding:18px 20px 22px}
 .card h3{font-family:Cinzel,serif;color:var(--gold2);margin:0 0 6px;font-size:1.4rem}
 .card p{margin:0;font-size:.98rem;color:#e8efe9}
+.card.go{position:relative;transition:opacity .7s,transform .25s,border-color .2s,box-shadow .2s}
+.card.go a.ficha{display:inline-block;margin-top:14px;color:var(--gold2);font-weight:800;text-decoration:none;border-bottom:2px solid var(--gold)}
+.card.go a.ficha:after{content:"";position:absolute;inset:0;border-radius:20px}
+.card.go a.ficha:focus-visible{outline:none}
+.card.go:hover,.card.go:focus-within{border-color:var(--gold2);box-shadow:0 0 0 2px var(--gold),0 16px 36px rgba(0,0,0,.45)}
+.card.go.in:hover{transform:translateY(-6px)}
+@media(prefers-reduced-motion:reduce){.card.go.in:hover{transform:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
 @media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,170px));justify-content:center;gap:16px}
@@ -305,9 +312,9 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>Meet the Beasts</h2>
     <p class="sub">They've always been here. You just have to know where to look.</p>
     <div class="cards">
-      <div class="card fade"><img loading="lazy" decoding="async" src="spike-card.jpg?v=4" alt="Spike, a small quill-covered Beast holding a striped sock"><div class="body"><h3>Spike</h3><p>A shy little quill-covered Beast who collects lost socks. Socks get snagged on Spike's quills… which might explain where all the lost socks go.</p></div></div>
-      <div class="card fade"><img loading="lazy" decoding="async" src="pip-card.jpg?v=4" alt="Pip, a small black fluffy Beast with huge amber eyes"><div class="body"><h3>Pip</h3><p>Small, black and fluffy, with huge amber eyes. Pip feels safest in the shadows, especially under children's beds — and is even more scared of you than you are of Pip.</p></div></div>
-      <div class="card fade"><img loading="lazy" decoding="async" src="brum-card.jpg?v=5" alt="Brum, a big shaggy reddish-brown Beast covered in wildflowers, with curved horns"><div class="body"><h3>Brum</h3><p>Big, shaggy and covered in wildflowers. Brum looks scary but is the most fearful Beast of all. When Brum gets nervous, golden pollen flies… and everyone nearby starts sneezing!</p></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="spike-card.jpg?v=4" alt="Spike, a small quill-covered Beast holding a striped sock"><div class="body"><h3>Spike</h3><p>A shy little quill-covered Beast who collects lost socks. Socks get snagged on Spike's quills… which might explain where all the lost socks go.</p><a class="ficha" href="/books/spike-and-the-missing-socks/">Open Spike's page →</a></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="pip-card.jpg?v=4" alt="Pip, a small black fluffy Beast with huge amber eyes"><div class="body"><h3>Pip</h3><p>Small, black and fluffy, with huge amber eyes. Pip feels safest in the shadows, especially under children's beds — and is even more scared of you than you are of Pip.</p><a class="ficha" href="/books/pip-and-the-mystery-under-the-bed/">Open Pip's page →</a></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="brum-card.jpg?v=5" alt="Brum, a big shaggy reddish-brown Beast covered in wildflowers, with curved horns"><div class="body"><h3>Brum</h3><p>Big, shaggy and covered in wildflowers. Brum looks scary but is the most fearful Beast of all. When Brum gets nervous, golden pollen flies… and everyone nearby starts sneezing!</p><a class="ficha" href="/books/brum-and-the-thousand-sneezes/">Open Brum's page →</a></div></div>
       <div class="card fade"><img loading="lazy" decoding="async" src="mystery-card.jpg" alt="A mystery Beast — coming soon"><div class="body"><h3>???</h3><p>A new Beast is on the way. Who could it be? Keep your eyes open… and listen closely.</p></div></div>
     </div>
   </div>
