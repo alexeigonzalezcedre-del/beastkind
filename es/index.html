@@ -119,6 +119,13 @@ h2{font-family:Cinzel,serif;font-weight:800;font-size:clamp(1.7rem,4vw,2.4rem);t
 .card .body{padding:18px 20px 22px}
 .card h3{font-family:Cinzel,serif;color:var(--gold2);margin:0 0 6px;font-size:1.4rem}
 .card p{margin:0;font-size:.98rem;color:#e8efe9}
+.card.go{position:relative;transition:opacity .7s,transform .25s,border-color .2s,box-shadow .2s}
+.card.go a.ficha{display:inline-block;margin-top:14px;color:var(--gold2);font-weight:800;text-decoration:none;border-bottom:2px solid var(--gold)}
+.card.go a.ficha:after{content:"";position:absolute;inset:0;border-radius:20px}
+.card.go a.ficha:focus-visible{outline:none}
+.card.go:hover,.card.go:focus-within{border-color:var(--gold2);box-shadow:0 0 0 2px var(--gold),0 16px 36px rgba(0,0,0,.45)}
+.card.go.in:hover{transform:translateY(-6px)}
+@media(prefers-reduced-motion:reduce){.card.go.in:hover{transform:none}}
 @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
 @media(max-width:520px){.cards{grid-template-columns:1fr;max-width:380px}}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,170px));justify-content:center;gap:16px}
@@ -300,9 +307,9 @@ footer .tagline{font-family:Fraunces,serif;font-style:italic;margin:0 0 18px}
     <h2>Conoce a las Beasts</h2>
     <p class="sub">Siempre han estado aquí. Solo hay que saber dónde mirar.</p>
     <div class="cards">
-      <div class="card fade"><img loading="lazy" decoding="async" src="../spike-card.jpg?v=4" alt="Spike, una Beast pequeña cubierta de púas con un calcetín de rayas"><div class="body"><h3>Spike</h3><p>Una Beast pequeña y tímida, cubierta de púas, que colecciona calcetines perdidos. Los calcetines se le quedan enganchados en las púas… y eso podría explicar adónde van los calcetines perdidos.</p></div></div>
-      <div class="card fade"><img loading="lazy" decoding="async" src="../pip-card.jpg?v=4" alt="Pip, una Beast pequeña, negra y peludita con enormes ojos ámbar"><div class="body"><h3>Pip</h3><p>Pequeño, negro y peludito, con enormes ojos color ámbar. Pip se siente seguro en las sombras, sobre todo debajo de las camas de los niños… y te tiene más miedo a ti que tú a él.</p></div></div>
-      <div class="card fade"><img loading="lazy" decoding="async" src="../brum-card.jpg?v=5" alt="Brum, una Beast grande y peluda, castaño rojizo, cubierta de flores silvestres y con cuernos curvos"><div class="body"><h3>Brum</h3><p>Grande, peludo y cubierto de flores silvestres. Brum parece temible, pero es la Beast más miedosa de todas. Cuando se pone nervioso, suelta polen dorado… ¡y todos los que están cerca empiezan a estornudar!</p></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="../spike-card.jpg?v=4" alt="Spike, una Beast pequeña cubierta de púas con un calcetín de rayas"><div class="body"><h3>Spike</h3><p>Una Beast pequeña y tímida, cubierta de púas, que colecciona calcetines perdidos. Los calcetines se le quedan enganchados en las púas… y eso podría explicar adónde van los calcetines perdidos.</p><a class="ficha" href="/es/libros/spike-y-los-calcetines-perdidos/">Entrar a la ficha de Spike →</a></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="../pip-card.jpg?v=4" alt="Pip, una Beast pequeña, negra y peludita con enormes ojos ámbar"><div class="body"><h3>Pip</h3><p>Pequeño, negro y peludito, con enormes ojos color ámbar. Pip se siente seguro en las sombras, sobre todo debajo de las camas de los niños… y te tiene más miedo a ti que tú a él.</p><a class="ficha" href="/es/libros/pip-y-el-misterio-debajo-de-la-cama/">Entrar a la ficha de Pip →</a></div></div>
+      <div class="card go fade"><img loading="lazy" decoding="async" src="../brum-card.jpg?v=5" alt="Brum, una Beast grande y peluda, castaño rojizo, cubierta de flores silvestres y con cuernos curvos"><div class="body"><h3>Brum</h3><p>Grande, peludo y cubierto de flores silvestres. Brum parece temible, pero es la Beast más miedosa de todas. Cuando se pone nervioso, suelta polen dorado… ¡y todos los que están cerca empiezan a estornudar!</p><a class="ficha" href="/es/libros/brum-y-los-mil-estornudos/">Entrar a la ficha de Brum →</a></div></div>
       <div class="card fade"><img loading="lazy" decoding="async" src="../mystery-card.jpg" alt="Una Beast misteriosa — muy pronto"><div class="body"><h3>???</h3><p>Una nueva Beast está en camino. ¿Quién será? Abre bien los ojos… y escucha con atención.</p></div></div>
     </div>
   </div>
